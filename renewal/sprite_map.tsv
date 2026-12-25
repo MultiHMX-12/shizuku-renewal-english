@@ -1,0 +1,65 @@
+w95	renewal	note
+max_c00	c000000	
+max_c01	c000001	
+max_c02	c000002	
+max_c03	c000003	
+max_c04	c000004	
+max_c09	c000009	
+max_c10	c010000	
+max_c11	c010001	
+max_c12	c010002	
+max_c13	c010003	
+max_c14	c010004	
+max_c15	c010005	
+max_c16	c010006	
+max_c17	c010007	
+max_c18	c010008	
+max_c19	c010009	
+max_c1a	c010010	
+max_c1b	c010011	
+max_c1c	c010012	
+max_c1d	c010013	
+max_c20	c020000	
+max_c21	c020001	
+max_c22	c020002	
+max_c23	c020003	
+max_c24	c020004	
+max_c25	c020005	
+max_c26	c020006	
+max_c27	c020007	
+max_c28	c020008	
+max_c29	c020009	
+max_c2a	c020010	
+max_c2b	c020011	
+max_c2c		no Renewal sprite
+max_c30	c030000	
+max_c31	c030001	exception to the pattern
+max_c32	c030002	
+max_c33	c030003	
+max_c34	c030004	
+max_c35	c060001	exception to the pattern
+max_c36	c070001	exception to the pattern
+max_c37	c030007	
+max_c40	c040000	
+max_c41	c040001	
+max_c42	c040002	
+max_c43	c040003	
+max_c44	c040004	
+max_c45	c040005	
+max_c46	c040006	
+max_c47	c040007	
+max_c48	c040008	
+max_c49	c040009	
+max_c50	c050000	
+max_c51	c050001	
+max_c52	c050002	
+max_c61		no Renewal sprite (6x: old bonus-route silhouettes, 69 blood splat)
+max_c62		no Renewal sprite (6x: old bonus-route silhouettes, 69 blood splat)
+max_c63		no Renewal sprite (6x: old bonus-route silhouettes, 69 blood splat)
+max_c64		no Renewal sprite (6x: old bonus-route silhouettes, 69 blood splat)
+max_c65		no Renewal sprite (6x: old bonus-route silhouettes, 69 blood splat)
+max_c66		no Renewal sprite (6x: old bonus-route silhouettes, 69 blood splat)
+max_c67		no Renewal sprite (6x: old bonus-route silhouettes, 69 blood splat)
+max_c68		no Renewal sprite (6x: old bonus-route silhouettes, 69 blood splat)
+max_c69		no Renewal sprite (6x: old bonus-route silhouettes, 69 blood splat)
+max_c6a		no Renewal sprite (6x: old bonus-route silhouettes, 69 blood splat)

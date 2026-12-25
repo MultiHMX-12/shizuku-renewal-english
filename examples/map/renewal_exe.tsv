@@ -1,0 +1,7 @@
+id	kind	addr	JP	EN
+s4e1560	sjis	4e1560	サイズが違います。本当にトーンカーブファイルかチェックしてください[%s]	
+s4e15a8	sjis	4e15a8	トーンカーブファイル[%s]がありません	
+s4e15d0	sjis	4e15d0	BMPデータのBIT数が異常です[%s](%dBIT?)	
+s4e15fc	sjis	4e15fc	BMPデータが３２ビットではありません[%s]	
+s4e1624	sjis	4e1624	BMPデータが２４ビットではありません[%s]	
+s4e164c	sjis	4e164c	ファイルが無いでぇ	

@@ -1,0 +1,32 @@
+w95	renewal (s<picture>?<variant>, ? = time of day)	times in bak.pak	note
+max_s01	s001?2	02	classroom, full
+max_s02	s001?0	012	classroom, empty
+max_s03	s001?1	012	classroom, a few students
+max_s07	s002?0	0	notebook
+max_s08			TV static: no Renewal picture found
+max_s10	s004?0	012	corridor (windows)
+max_s11	s005?0	12	school building
+max_s12	s006?0	012	corridor
+max_s13	s008?0	123	room with tables (evening)
+max_s14	s008?0	123	same room (night)
+max_s15	s009?0	012	building and tree
+max_s16	s024?0	2	window
+max_s18	s025?0	12	door, closed (s025?2 too; the vote picked s006, wrong)
+max_s19	s025?1	12	door, open (s025?3 too)
+max_s20	s010?0	2	school gate
+max_s21	s026?0	0	infirmary
+max_s22	s011?0	012	stairs
+max_s23	s012?0	1	burger
+max_s24	s013?0	02	gym
+max_s25	s015?0	0	assembly crowd
+max_s26	s016?0	2	storage room
+max_s27	s017?0	23	lockers
+max_s28	s018?0	2	room
+max_s29	s019?0	2	intercom
+max_s30	s020?0	012	computer room
+max_s31	s021?0	012	rooftop door
+max_s34	s022?0	012	rooftop fence
+max_s39	s014?0	2	room
+max_s37	s027?0	0	still ripple (s02700, shown after the movie); ripple: game opening + Ruriko's tears in flashbacks (EXE 0x401109); Renewal plays movies (renewal/apc/*.gif via apc.py) mov/hamon.apc + hamonAll.apc instead (SCN051/082/083/085/087/095/501/510)
+max_s40			music room (Yamaha keyboard), old bonus route scn189/191; unpaired: route dropped, no music room picture or 音楽室 line in Renewal
+-	-	-	Renewal-only pictures (102): s000?0 s001?3 s003?0 s003?1 s004?1 s005?1 s005?2 s006?1 s006?2 s006?3 s006?4 s006?5 s006?6 s006?7 s008?1 s008?2 s008?3 s008?4 s008?5 s008?6 s008?7 s008?8 s008?9 s009?1 s009?2 s009?3 s009?4 s010?1 s011?1 s014?1 s014?2 s014?3 s017?1 s017?2 s018?1 s018?2 s018?3 s021?1 s021?2 s021?3 s021?4 s023?0 s024?1 s025?4 s025?5 s025?9 s027?0 s028?0 s028?1 s028?2 s028?3 s029?0 s030?0 s030?1 s030?2 s030?3 s030?4 s030?5 s030?6 s030?7 s030?8 s030?9 s031?0 s032?0 s032?1 s032?2 s033?0 s033?1 s033?2 s033?3 s033?4 s033?5 s033?9 s034?0 s034?1 s034?2 s034?3 s034?4 s035?0 s035?1 s035?2 s035?3 s036?0 s036?1 s036?2 s036?3 s036?4 s036?5 s037?0 s037?1 s080?0 s081?0 s082?0 s083?0 s100?0 s101?0 s102?0 s103?0 s200?0 s200?1 s200?2 s999?0

@@ -1,0 +1,813 @@
+# file	op	part	id	JP	EN    (rnscript.py: SCN801, the Renewal omake; file, op offset, part as renewal_script.tsv)
+SCN801.SDT	004ec	0	d1	　お疲れ様でした。おまけです。	Thank you for playing, and welcome to the Omake.
+SCN801.SDT	004ec	1	d2	　おかげさまで旧作『雫』は数多くのファンの方々に今も愛され続けており、本来ならばおまけの脚本もそのまま…と参りたかったのですが、なにぶん長き歳月は作品周辺の状況を一変させており、今回のリニューアルに合わせ作り直させていただきました。	Thanks to your support, the original "Shizuku" is still beloved by many to this day. We would have loved to keep the original Omake... However, it's been so long, the context of this release is too different. Therefore, we have rewritten it for this Renewal.
+SCN801.SDT	004ec	2	d3	　ご覧の皆様には、本編や旧おまけとのイメージの相違に驚かれるかもしれませんが、そこは過ぎ去った幾星霜を想うような、暖かい目で見ていただければ幸いです。	Readers may be surprised at how different it feels from the main story and the old Omake, but we hope you will look upon it warmly, as one might look back on this distant past.
+SCN801.SDT	004ec	3	d4	　それでは、今しばらくのおつきあいを…。	And now, please bear with us a little while longer...
+SCN801.SDT	006fe	0	d5	　僕のせいじゃない。	It's not my fault.
+SCN801.SDT	00719	0	d6	　…とは言い切れないのかもしれないけど、というか状況を説明するときっと、誰にだって「お前が悪い」と言われちゃうような気がするんだけど、でも…。	...Well, I can't say that for sure. Actually, if I explained the situation, everyone would likely blame me, but still...
+SCN801.SDT	00719	1	d7	　でも、僕はこうしようと思ってこうしたんじゃなくて、もちろんこれでいいとも思ってなくて、でも、でもこうなっちゃって…。	It's not like I did it on purpose, even less so that I'm fine with the situation, but things turned out like this...
+SCN801.SDT	00828	0	d8	　解決策？	A solution?
+SCN801.SDT	00828	1	d9	　そんなのあったらとっくにそうしてる。僕みたいに普通の男の子に、こんな難問、解決できっこない。そう、僕じゃなくても、誰が僕でも、解けないはずだ。	If I had one, I'd have used it long ago. There's no way an ordinary guy like me can solve such a tough problem. That's right, even if it weren't me, whoever was in my place couldn't solve it either.
+SCN801.SDT	008cd	0	d10	　選べない。	I can't choose.
+SCN801.SDT	008cd	1	d11	　僕には到底…選べない。	There's no way I could ever... choose.
+SCN801.SDT	0092c	0	d12	　　　　　　　　　　―　沙　織　―　　　　　　　　　　　　　	\n\n\n\n\n　　　　　　　　　　-- Saori --
+SCN801.SDT	009ed	0	d13	「…祐くん」	"...Yuu-kun."
+SCN801.SDT	00a26	0	d14	「祐くん。どうしたの？」	"Yuu-kun. What's wrong?"
+SCN801.SDT	00a26	1	d15	「…あ、ごめん。なんでもないよ」	"...Ah, sorry. It's nothing."
+SCN801.SDT	00aae	0	d16	「…よかった」	"...Good."
+SCN801.SDT	00ac1	0	d17	　放課後の教室。いつものように、ホームルームと部活の間の短い時間を惜しんで、沙織ちゃんは僕に会いに来てくれる。	The classroom after school. As always, Saori-chan comes to see me, making the most of the short time between homeroom and club activities.
+SCN801.SDT	00ac1	1	d18	　キラキラの眩しい笑顔。	A sparkling, dazzling smile.
+SCN801.SDT	00ac1	2	d19	　花にたとえるなら…ひまわりだろうか。	Like some flower... a sunflower?
+SCN801.SDT	00ac1	3	d20	　なんの変哲もない一日の終わり、なんの変哲もない教室の一角。そこが、笑顔一つで夏の高原になる。	The end of a perfectly ordinary day, a perfectly ordinary corner of the classroom. With just one smile, it turns into a summer highland.
+SCN801.SDT	00ac1	4	d21	　安心した彼女が大げさになで下ろすと、胸が揺れた。	She heaves an exaggerated sigh of relief, and her chest heaves right along with it.
+SCN801.SDT	00ac1	5	d22	　中身を知ってる僕の心臓が、一拍大きく打つ。	Knowing what's under there, my heart skips a beat.
+SCN801.SDT	00c87	0	d23	「考え事？」	"Lost in thought?"
+SCN801.SDT	00c87	1	d24	「ううん。ただぼーっとしてただけ。ごめんごめん。よくないよね。せっかく沙織ちゃんと一緒にいるのに」	"No. I was just spacing out. Sorry, sorry. I should at least help it now that I finally get to be with you, Saori-chan."
+SCN801.SDT	00d47	0	d25	「えっ！？　あ、あはは、あは、そんなの気にしないで、	"Huh?! Ah, ahaha, aha, don't worry about that,
+SCN801.SDT	00d9a	0	d26	あはは、ゆ、祐くんったらもー、お上手なんだからん！！」	ahaha, g-geez, Yuu-kun, you're such a smooth talker!!"
+SCN801.SDT	00dd5	0	d27	　ぽんぽんぽん。	*Pat, pat, pat.*
+SCN801.SDT	00dd5	1	d28	　沙織ちゃんの手が柔らかく僕の二の腕に触れる。	Saori-chan's hand softly touches my upper arm.
+SCN801.SDT	00dd5	2	d29	　その触れるだけの軽さに優しさを感じた僕は思わず、その優しい指の持ち主を見つめていた。	Feeling kindness in that light touch, I find myself gazing at the owner of those gentle fingers.
+SCN801.SDT	00ebb	0	d30	「…ゆ、祐くん…。　それ、だめ…」	"...Y-Yuu-kun... Don't do that..."
+SCN801.SDT	00ebb	1	d31	「…え？」	"...Huh?"
+SCN801.SDT	00f10	0	d32	「見つめるの…」	"Staring at me like that..."
+SCN801.SDT	00f10	1	d33	「あ…あ、うん、あの…。	"Ah... ah, yeah, um...
+SCN801.SDT	00f10	2	d34	　…だめ？」	...I can't?"
+SCN801.SDT	00f10	3	d35	　何言ってるんだろう。だめ、って言ってるのに。	What am I saying? She just told me not to.
+SCN801.SDT	00fc6	0	d36	「…う…」	"...Mm..."
+SCN801.SDT	00fc6	1	d37	　それでも沙織ちゃんは、頬を染め瞳を伏せて、じっとそうしてくれていた。	Even so, Saori-chan blushes, lowers her eyes, and lets me keep looking.
+SCN801.SDT	00fc6	2	d38	　いつの間にか、僕を叩いた手が、僕の手と結ばれている。	At some point, the hand that was patting me has become entwined with mine.
+SCN801.SDT	00fc6	3	d39	　熱いその手のひらが、彼女そのものみたいで、汗ばむほどに心地よかった。	Her hot palm feels like her very self, so comfortable I could break into a sweat.
+SCN801.SDT	010e8	0	d40	「…もう…行かなきゃ…」	"...I... have to go..."
+SCN801.SDT	010e8	1	d41	「うん…」	"Yeah..."
+SCN801.SDT	010e8	2	d42	　口元でこねる反対の指の間からそんな言葉を一つ出すと、	Letting those words slip out from between the fingers she fidgets with at her lips,
+SCN801.SDT	0117d	0	d43	　すっ	*swish*,
+SCN801.SDT	0117d	1	d44	　とその赤い唇を、僕に寄せた。	she brings her red lips close to mine.
+SCN801.SDT	0117d	2	d45	「…誰かに見られちゃうよ」	"...Someone might see us."
+SCN801.SDT	011e4	0	d46	「はやく」	"Hurry."
+SCN801.SDT	011e4	1	d47	「もう…」	"Geez..."
+SCN801.SDT	01201	0	d48	　二人の間で、空気が鳴った。	Between us, the air makes a sound.
+SCN801.SDT	01201	1	d49	　淡く、軽く、優しく…触れるだけ。	Faint, light, gentle... just a touch.
+SCN801.SDT	01262	0	d50	「ん…」	"Mm..."
+SCN801.SDT	01262	1	d51	「…だーめ」	"...Nope."
+SCN801.SDT	0129d	0	d52	「…んー…　いじわる…」	"...Mmm... Meanie..."
+SCN801.SDT	0129d	1	d53	　それ以上を求める彼女から身を離すと、そうして拗ねる。この拗ねた顔を見たいから、そうしたのかもしれない。	When I pull away from her as she asks for more, she pouts like that. Maybe I did it because I wanted to see that pouting face.
+SCN801.SDT	01328	0	d54	「迫ってるのは、沙織ちゃんだろ」	"You're the one coming on to me, Saori-chan."
+SCN801.SDT	01395	0	d55	「迫らせてるのは、祐くんだよ？」	"You're the one making me do it, Yuu-kun!"
+SCN801.SDT	01395	1	d56	「もお…」	"Geez..."
+SCN801.SDT	0140e	0	d57	「あははははは…」	"Ahahahahaha..."
+SCN801.SDT	0140e	1	d58	　笑顔満開、席を立つ。	With a beaming smile, she gets up from her seat.
+SCN801.SDT	0140e	2	d59	　名残惜しげに、二人の間で最後まで絡む指。	Our fingers stay intertwined until the very last moment, reluctant to part.
+SCN801.SDT	0140e	3	d60	　その指を振った。	Then I wave those fingers.
+SCN801.SDT	0149b	0	d61	「…行ってくるね」	"...I'm off."
+SCN801.SDT	0149b	1	d62	「がんばって」	"Good luck."
+SCN801.SDT	014e2	0	d63	「うん」	"Okay."
+SCN801.SDT	01500	0	d64	　――彼女の去った教室は、信じられないほどがらんどうだった。	The classroom she left is unbelievably empty.
+SCN801.SDT	01500	1	d65	　夢が覚める。	The dream ends.
+SCN801.SDT	01500	2	d66	　夏の日射しも、高原の風も無い。	No summer sunshine, no highland wind.
+SCN801.SDT	01500	3	d67	　ひまわりどころじゃない。	A sunflower doesn't even come close.
+SCN801.SDT	01500	4	d68	”…太陽、かな”	"...More like the sun."
+SCN801.SDT	01500	5	d69	　そう言うと、きっと笑う。	If I told her that, she'd surely laugh.
+SCN801.SDT	01500	6	d70	　だから、言ってみたい、と思った。	That's why I think I'd like to tell her.
+SCN801.SDT	0161f	0	d71	　　　　　　　　　　―　瑞　穂　―　　　　　　　　　　　　　	\n\n\n\n\n　　　　　　　　　　-- Mizuho --
+SCN801.SDT	016dc	0	d72	「祐介さん…ただいま」	"Yuusuke-san... I'm back."
+SCN801.SDT	016dc	1	d73	「…おかえり」	"...Welcome back."
+SCN801.SDT	016dc	2	d74	　生徒会の仕事を軽く片づけて、瑞穂ちゃんが来てくれた。	Mizuho-chan has quickly wrapped up her student council work and come to see me.
+SCN801.SDT	016dc	3	d75	　瑞穂ちゃんは…小さくて、軽くて、ふうわりしていて、まるで空気のようにそこにいる。いつでも柔らかな、微笑みをたたえて。	Mizuho-chan is... small, light and soft, there beside me like the very air. Always wearing a gentle smile.
+SCN801.SDT	017d7	0	d76	「帰らないんですか？」	"Aren't you going home?"
+SCN801.SDT	017d7	1	d77	「帰っても一人だし。どこにいても一緒だよ」	"I'd just be alone at home. It's the same wherever I am."
+SCN801.SDT	0183e	0	d78	「一人がお好きですか？」	"Do you like being alone?"
+SCN801.SDT	0183e	1	d79	「嫌いじゃないけど」	"I don't hate it."
+SCN801.SDT	0188f	0	d80	「二人は？」	"And being two?"
+SCN801.SDT	0188f	1	d81	「…嫌いじゃないよ」	"...I don't hate that either."
+SCN801.SDT	018d4	0	d82	「…そばに行っても、いいですか？」	"...May I come over next to you?"
+SCN801.SDT	018d4	1	d83	「…来てください」	"...Please do."
+SCN801.SDT	0192d	0	d84	「ふふっ…」	"Hehe..."
+SCN801.SDT	0193e	0	d85	　あたりまえのようにすぐそばに立って、身を寄せてくれる。肩が触れるか触れないかのその距離と、押しつけがましくないその位置が、彼女らしい。	She comes to stand right next to me as if it were the most natural thing, and leans close. That distance where our shoulders barely touch, that position that never feels pushy, is so very her.
+SCN801.SDT	0193e	1	d86	　二人並んで、窓の外を見てる。	The two of us stand side by side, looking out the window.
+SCN801.SDT	0193e	2	d87	　ふと傾ぐ髪。	Her hair tilts toward me.
+SCN801.SDT	0193e	3	d88	　わかっているけど、わざと訊く。	I know what she wants, but I ask anyway.
+SCN801.SDT	01a25	0	d89	「なでていいですか」	"May I pat your head?"
+SCN801.SDT	01a5c	0	d90	「はい。おねがいします」	"Yes. Please do."
+SCN801.SDT	01a79	0	d91	　さわ…。	*Stroke...*
+SCN801.SDT	01a79	1	d92	　さわさわさわ…。	*Stroke, stroke, stroke...*
+SCN801.SDT	01a79	2	d93	　溶けるように柔らかいネコっ毛が、指に絡む。まるで綿菓子みたいなその髪を慎重に慎重に撫でていると、やがて彼女はゆっくりと目を閉じた。	Her soft, fine hair, so soft it seems to melt, tangles around my fingers. As I carefully, carefully stroke that cotton-candy hair, she slowly closes her eyes.
+SCN801.SDT	01b44	0	d94	「…ふぅ…」	"...Haah..."
+SCN801.SDT	01b44	1	d95	　気持ちよさそうな、小さな吐息。	A small, contented sigh.
+SCN801.SDT	01b44	2	d96	　気を取られて、つい手がすべる。	Distracted by it, my hand slips.
+SCN801.SDT	01bdf	0	d97	「ひゃ」	"Hya!"
+SCN801.SDT	01bdf	1	d98	　触れてしまったうなじ。肩を跳ねて驚く彼女。	I've touched the nape of her neck. Her shoulders jump in surprise.
+SCN801.SDT	01bdf	2	d99	「ご、ごめん。くすぐったかった？」	"S-sorry. Did that tickle?"
+SCN801.SDT	01c60	0	d100	「は、はい…でも」	"Y-yes... but..."
+SCN801.SDT	01c9d	0	d101	「続けても、いいですよ」	"You can keep going, if you like."
+SCN801.SDT	01c9d	1	d102	　誘われるままに勝手に動こうとする指を制するのは、すごく大変なことだった。	Holding back my fingers, which want to wander wherever she invites them, takes enormous effort.
+SCN801.SDT	01d08	0	d103	「瑞穂ちゃんは？　そっちの方が、いいの？」	"What about you, Mizuho-chan? Would you prefer that?"
+SCN801.SDT	01d7f	0	d104	「…えと」	"...Um."
+SCN801.SDT	01d7f	1	d105	　一瞬、上目遣いにこっちを見て、笑って、また目を伏せた。	For a moment, she looks up at me, smiles, and lowers her eyes again.
+SCN801.SDT	01e0c	0	d106	「なでてください」	"Please pat my head."
+SCN801.SDT	01e0c	1	d107	「…はい」	"...Okay."
+SCN801.SDT	01e0c	2	d108	　髪に手を戻すと、彼女はその小さな頭を僕のもたせかけた。いつもの位置。肩に頭が乗って、そこに手が乗って。	When I put my hand back on her hair, she rests her small head against me. Our usual position. Her head on my shoulder, my hand on her head.
+SCN801.SDT	01e0c	3	d109	　寝息のような吐息を聞いて、安らぎに身を任せる。	Listening to her breathing, soft as a sleeper's, I give myself over to the peace.
+SCN801.SDT	01e0c	4	d110	　儚く、か弱いようでいて、人に安らぎを与える力、そんな強さも持っている。	She seems fragile and delicate, yet she has the power to give people peace. That kind of strength.
+SCN801.SDT	01e0c	5	d111	　瑞穂ちゃんは…野に咲き誇るひな菊、かな。	Mizuho-chan is... a little daisy blooming proudly in a field, maybe.
+SCN801.SDT	01f4d	0	d112	「…デイジー、とか」	"...A daisy, maybe."
+SCN801.SDT	01fae	0	d113	「はい？」	"Pardon?"
+SCN801.SDT	01fae	1	d114	「瑞穂ちゃんを花にたとえると。駄目？」	"If I compared you to a flower, Mizuho-chan. No good?"
+SCN801.SDT	01fae	2	d115	　驚きが笑顔に変わるのは、ほんの一瞬。	Her surprise turns into a smile in just an instant.
+SCN801.SDT	01fae	3	d116	　そしてときどき、瑞穂ちゃんは一枚上手。	And sometimes, Mizuho-chan is one step ahead of me.
+SCN801.SDT	0207f	0	d117	「…花にたとえてもらっただけで、幸せ。　…あっ」	"...Just being compared to a flower makes me happy. ...Ah!"
+SCN801.SDT	0207f	1	d118	　くしゃくしゃくしゃっ…。	*Ruffle, ruffle, ruffle...*
+SCN801.SDT	0207f	2	d119	　照れ隠し、少し乱暴に髪を遊んだ。	To hide my embarrassment, I play with her hair a little roughly.
+SCN801.SDT	0207f	3	d120	　頬が熱くて、痛い。	My cheeks are hot. It hurts.
+SCN801.SDT	02114	0	d121	「瑞穂ちゃん、お上手だね」	"You're a smooth talker too, Mizuho-chan."
+SCN801.SDT	0217b	0	d122	「祐介さんほどじゃ、ないです」	"Not as much as you, Yuusuke-san."
+SCN801.SDT	0217b	1	d123	「…ははっ、まいりました」	"...Haha, you got me."
+SCN801.SDT	02202	0	d124	「ふふふ…まいりました」	"Hehehe... You got me too."
+SCN801.SDT	0221f	0	d125	　さわっ…。	*Stroke...*
+SCN801.SDT	0221f	1	d126	　言葉と同じお返しに、瑞穂ちゃんが僕の髪に触れてくれた。そして、優しくくしけずる。僕も思わず、目を細めた。それも、同じ。	Returning the favor just as she returned my words, Mizuho-chan touches my hair. Then she gently combs it. I can't help narrowing my eyes. Just like her.
+SCN801.SDT	0221f	2	d127	　――二人はしばらくそうしていた。	For a while, the two of us stay like that.
+SCN801.SDT	0221f	3	d128	　撫でて、撫でさせていた。	Stroking, and letting ourselves be stroked.
+SCN801.SDT	02322	0	d129	　　　　　　　　　　―　香奈子　―　　　　　　　　　　　　　	\n\n\n\n\n　　　　　　　　　　-- Kanako --
+SCN801.SDT	023c7	0	d130	　――ふらり。	Someone wanders in.
+SCN801.SDT	023c7	1	d131	　瑞穂ちゃんも帰った教室に、陰のある影。	A shadowy figure in the classroom Mizuho-chan has left too.
+SCN801.SDT	023c7	2	d132	　太田香奈子…今は僕だけが知る、闇を持つ人。	Kanako Ohta... a person carrying a darkness that only I know about now.
+SCN801.SDT	02450	0	d133	「待ちぶせ？　暇ね」	"Lying in wait? You must have a lot of free time."
+SCN801.SDT	02450	1	d134	「わざわざ来てくれたの？　暇だね」	"You came all the way here for me? You must have a lot of free time."
+SCN801.SDT	024ad	0	d135	「ふっ…」	"Hmph..."
+SCN801.SDT	024ad	1	d136	　全てを知っているからだろうか…太田さん…香奈子ちゃんは、僕にあたる。でも、あたってくれる。	Maybe because I know everything... Ohta-san... Kanako-chan takes it out on me. But she does it because she can.
+SCN801.SDT	024ad	2	d137	　僕は精一杯背伸びして、それに応える。	I stand as tall as I can and answer her.
+SCN801.SDT	024ad	3	d138	　それが…なんだか、やらなきゃならないことのように思えたし、それに。	Somehow, it feels like something I have to do, and besides...
+SCN801.SDT	024ad	4	d139	　軽やかに机に腰掛けて、冷たく燃える瞳でこちらを見ている彼女。	She sits lightly on a desk and watches me with coldly burning eyes.
+SCN801.SDT	025e8	0	d140	「…ひとり？」	"...All alone?"
+SCN801.SDT	025e8	1	d141	「ふたり。香奈子ちゃんと」	"Two of us. You and me, Kanako-chan."
+SCN801.SDT	02661	0	d142	「…ふぅ…」	"...Haah..."
+SCN801.SDT	02661	1	d143	　ため息をついて、視線を外す彼女。	She sighs and looks away.
+SCN801.SDT	026da	0	d144	「無理しないで」	"Don't push yourself."
+SCN801.SDT	026da	1	d145	「無理じゃないよ」	"I'm not pushing myself."
+SCN801.SDT	0274d	0	d146	「似合ってないもの」	"It doesn't suit you."
+SCN801.SDT	0274d	1	d147	「…それはそうかも」	"...You might be right about that."
+SCN801.SDT	0274d	2	d148	　思わず苦笑いすると、彼女はその瞳を上げた。	When I can't help a wry smile, she raises her eyes.
+SCN801.SDT	027f0	0	d149	「変な人」	"You're weird."
+SCN801.SDT	027f0	1	d150	「そうかも」	"Maybe."
+SCN801.SDT	0282d	0	d151	「なんの得にもならないのに」	"There's nothing in it for you."
+SCN801.SDT	0282d	1	d152	「君とこうしていられる」	"I get to be here with you like this."
+SCN801.SDT	028b0	0	d153	「だから似合ってないって」	"I told you, it doesn't suit you."
+SCN801.SDT	028b0	1	d154	　少し眉を上げて、少し強い語気で、怒る。	Raising her eyebrows a little, her tone a little sharper, she gets angry.
+SCN801.SDT	028b0	2	d155	　でもそれは、無気力と無感動より、ずっといい。	But that's much better than apathy and numbness.
+SCN801.SDT	028b0	3	d156	　そしてそれに気づかない、彼女じゃなかった。	And she isn't the type not to notice.
+SCN801.SDT	0299f	0	d157	「…変な人」	"...You're weird."
+SCN801.SDT	0299f	1	d158	　眉と頬とが、緩くほどけた。	Her brows and cheeks relax.
+SCN801.SDT	0299f	2	d159	　笑顔、というにはほど遠いけど、無表情より、ずっといい。	It's far from a smile, but it's much better than no expression at all.
+SCN801.SDT	0299f	3	d160	　――綺麗な人だ。	She's beautiful.
+SCN801.SDT	0299f	4	d161	　いつものように、そう思った。	I think so, like always.
+SCN801.SDT	0299f	5	d162	　夜に咲く白い百合。	A white lily blooming at night.
+SCN801.SDT	0299f	6	d163	　そこだけがぼんやりと、幻のように光っている。	Only that spot glows faintly, like an illusion.
+SCN801.SDT	02ad2	0	d164	「なに、笑ってるの？　おかしい？　私の顔」	"What are you smiling about? Is it funny? My face?"
+SCN801.SDT	02ad2	1	d165	「うん」	"Yeah."
+SCN801.SDT	02ad2	2	d166	　ぱふ。	*Pff.*
+SCN801.SDT	02ad2	3	d167	　とても遅い平手打ちが、僕の頬を襲う。	A very slow slap lands on my cheek.
+SCN801.SDT	02b87	0	d168	「笑わないで」	"Don't laugh."
+SCN801.SDT	02b87	1	d169	「笑って」	"Then you smile."
+SCN801.SDT	02bc6	0	d170	「無理」	"I can't."
+SCN801.SDT	02bc6	1	d171	「じゃ僕も無理」	"Then I can't stop either."
+SCN801.SDT	02c2d	0	d172	「…ふっ…」	"...Heh..."
+SCN801.SDT	02c2d	1	d173	　さっきよりも、かなり笑顔。	Much more of a smile than before.
+SCN801.SDT	02c2d	2	d174	　僕の顔も、もっとほころぶ。	My face breaks into an even bigger smile.
+SCN801.SDT	02c2d	3	d175	　平手打ちはいつの間にか、僕の頬を撫でていた。	Before I know it, the slap has turned into her stroking my cheek.
+SCN801.SDT	02cf2	0	d176	「…笑っても、いいの？」	"...Am I allowed to smile?"
+SCN801.SDT	02cf2	1	d177	「あたりまえじゃないか」	"Of course you are."
+SCN801.SDT	02d5b	0	d178	　でもそういうと…。	But when I say that...
+SCN801.SDT	02d5b	1	d179	　張ってた気がほぐれると、彼女の表情は崩れた。	The tension she was holding on to loosens, and her expression crumbles.
+SCN801.SDT	02d5b	2	d180	　胸に去来するいろいろが、笑顔にさせない。	All the things rushing through her heart won't let her smile.
+SCN801.SDT	02d5b	3	d181	　焦ることはない。	There's no need to hurry.
+SCN801.SDT	02d5b	4	d182	　僕は頬の手を取り、誘った。	I take the hand on my cheek and invite her.
+SCN801.SDT	02e0a	0	d183	「一緒に帰ろうか。手を繋いで、並んで。…ね？」	"Let's go home together. Holding hands, side by side. ...Okay?"
+SCN801.SDT	02e85	0	d184	「………うん…」	".........Okay..."
+SCN801.SDT	02e85	1	d185	　少しだけ力を込めると、ほんの少しだけ、力が還ってきた。	When I squeeze a little, a tiny bit of strength comes back.
+SCN801.SDT	02e85	2	d186	　闇を閉ざすには刻が要る。	It takes time to close off the darkness.
+SCN801.SDT	02e85	3	d187	　この百合が朝の光の中で輝くには、もう少し時間が必要なのかもしれない。	For this lily to shine in the morning light, it may need a little more time.
+SCN801.SDT	02e85	4	d188	　だけどもし、その力になれれば、そんなに素敵なことはない…。	But if I could help her with that, nothing could be more wonderful...
+SCN801.SDT	02fd5	0	d189	　…と、これにて本日のおつとめ、終了～。	...And with that, today's duties are done.
+SCN801.SDT	02fd5	1	d190	　いやはや、今日もワクワクとドキドキがいっぱいでした。	Well, well, today was full of excitement and thrills again.
+SCN801.SDT	02fd5	2	d191	　ささ、<R人気|ひとけ>のないうちに早く香奈子ちゃんを送って…。	Now, let's hurry and take Kanako-chan home while nobody's around...
+SCN801.SDT	030fc	0	d192	「あれ？　香奈子ちゃん？」	"Huh? Kanako-chan?"
+SCN801.SDT	03137	0	d193	「あ…瑞穂」	"Ah... Mizuho."
+SCN801.SDT	03137	1	d194	　そう、瑞穂ちゃんにも見つからないように校舎を出るまでは安心できなくて	Right, I can't relax until we're out of the school building without Mizuho-chan seeing us either...
+SCN801.SDT	03137	2	d195	　…ってわあ！！	...WHOA!!
+SCN801.SDT	031a6	0	d196	「み、瑞穂ちゃん！？」	"M-Mizuho-chan?!"
+SCN801.SDT	031df	0	d197	「祐介さん…あの、その、どうして…その、二人は手を繋いでるのかな？」	"Yuusuke-san... um, well, why... um, why are you two holding hands?"
+SCN801.SDT	031df	1	d198	「いや、これはその…」	"Well, this is, uh..."
+SCN801.SDT	03288	0	d199	「恋人だもん」	"Because we're lovers."
+SCN801.SDT	032e1	0	d200	「はいぃい！？」	"Whaaat?!"
+SCN801.SDT	032f6	0	d201	　ぎゅっ。	*Squeeze.*
+SCN801.SDT	032f6	1	d202	　僕の右手に力が込められ…。	She grips my right hand tighter...
+SCN801.SDT	032f6	2	d203	　か、香奈子ちゃん香奈子ちゃん、この場は、この場はとりあえず、とりあえずごまかすことを最優先に～～～。	K-Kanako-chan, Kanako-chan, right now, right now our top priority is, for now, for now, to cover this up.
+SCN801.SDT	033d3	0	d204	「か、香奈子ちゃん、悪い冗談は止めてよ、心臓によくないもの」	"K-Kanako-chan, stop with the bad jokes, it's not good for my heart."
+SCN801.SDT	033d3	1	d205	「あの、その、あの、その」	"Um, well, um, well..."
+SCN801.SDT	0347a	0	d206	「冗談じゃないわよ。れっきとした事実」	"It's no joke. It's an undeniable fact."
+SCN801.SDT	0347a	1	d207	　…ぴとっ。	...*Cling.*
+SCN801.SDT	0347a	2	d208	　オタつく僕、それに構わず香奈子ちゃんは身体を密着させ頬を寄せ…。	Paying no mind to my flustering, Kanako-chan presses her body against me and brings her cheek close...
+SCN801.SDT	0347a	3	d209	　ってわあ！　それは！　それはちょっとおおおお！！！	Whoa! That's! That's a bit toooo much!!!
+SCN801.SDT	0354b	0	d210	　…ちゅ。	...*Smooch.*
+SCN801.SDT	03578	0	d211	「…ほら」	"...See?"
+SCN801.SDT	035cd	0	d212	「あ、わ、わ、あ、あ、わ、ゆ、祐介さんっ！！」	"Ah, wa, wa, ah, ah, wa, Y-Yuusuke-san!!"
+SCN801.SDT	035cd	1	d213	「あ、えーとこれはほら、あのー、やっ、やっぱり悪い冗談だよ、悪い冗談！　ね、太田さん！？」	"Ah, um, this is, you see, uh, i-it's just a bad joke after all, a bad joke! Right, Ohta-san?!"
+SCN801.SDT	036a0	0	d214	「…瑞穂の方がいいの？」	"...You'd rather have Mizuho?"
+SCN801.SDT	036fb	0	d215	　キラーン。	*Gleam.*
+SCN801.SDT	036fb	1	d216	　ああ瞳が。香奈子ちゃんの瞳が冷たく光るー。	Oh no, her eyes. Kanako-chan's eyes are glinting coldly.
+SCN801.SDT	036fb	2	d217	「いや、そういうことじゃなくて」	"No, that's not what I mean."
+SCN801.SDT	037a6	0	d218	「…と、いうことは香奈子ちゃんの方がいいんですか」	"...So, what you mean is, you'd rather have Kanako-chan?"
+SCN801.SDT	03819	0	d219	　ゆら～ん。	*Flicker*
+SCN801.SDT	03819	1	d220	　ああ炎が。瑞穂ちゃんの背後に紅蓮の炎がー。	Oh no, flames. Crimson flames are rising behind Mizuho-chan.
+SCN801.SDT	0389c	0	d221	「…前からおかしいなとは思ってたんです、	"...I always thought something was off,
+SCN801.SDT	038e5	0	d222	なんだかいつも特定の時間だけしか会ってくれないし、	you only ever see me at certain times,
+SCN801.SDT	03936	0	d223	お休みの日でも取り立てて何もすることなさそーなのにいつも会ってくれるわけじゃないし！！」	and even on days off when you obviously have nothing to do, you don't always see me!!"
+SCN801.SDT	03936	1	d224	「いや、だからそれは、あの」	"No, that's because, um..."
+SCN801.SDT	039f9	0	d225	「その目で見るまで気づかなかったの？　瑞穂、眼鏡、換えたら？」	"You didn't notice until you saw it with your own eyes? Mizuho, maybe you should change your glasses."
+SCN801.SDT	03a84	0	d226	「わー！　ひどいよー！」	"Waah! That's mean!"
+SCN801.SDT	03a84	1	d227	「というより二人は親友じゃないの！？」	"And aren't you two supposed to be best friends?!"
+SCN801.SDT	03ae7	0	d228	「友情より愛情！　決まってんじゃない！！」	"Love over friendship! Obviously!!"
+SCN801.SDT	03b58	0	d229	「…そんなことだから悪い男に騙されて顔中に包帯巻く羽目になるんです」	"...That's exactly why you got fooled by a bad man and ended up with bandages all over your face."
+SCN801.SDT	03be9	0	d230	「いーじゃない別に！！　そんな遠い昔の話は綺麗さっぱり忘れたわ！！」	"So what?! I've completely forgotten that ancient history!!"
+SCN801.SDT	03be9	1	d231	　強っ！	Tough!
+SCN801.SDT	03c84	0	d232	「祐介さん！　そんな中古品よりぜひピカピカの新品の私をー！！」	"Yuusuke-san! Instead of that secondhand goods, please take me, all shiny and brand new!!"
+SCN801.SDT	03c84	1	d233	　またヤな表現だなそれも。	That's a nasty way to put it too.
+SCN801.SDT	03d27	0	d234	「ムカツク～！	"How annoying!
+SCN801.SDT	03d56	0	d235	　駄目よ祐介いくらつるぺた好きだからって	No way, Yuusuke, I know you like them flat,
+SCN801.SDT	03d9d	0	d236	凹凸無いとつまんないわよいやこれはマジでマジで」	but no curves gets boring, I mean it, seriously."
+SCN801.SDT	03dee	0	d237	「香奈子ちゃんだっていうほど立派じゃないじゃない！	"You're not as impressive as you claim either, Kanako-chan!
+SCN801.SDT	03e43	0	d238	『中途半端なぐらいなら薄い方がいいよ、君の鼓動がよく聞こえるから』って	'If they're only halfway, I'd rather they be small, so I can hear your heartbeat better,'
+SCN801.SDT	03ea8	0	d239	祐介さんいつも言ってるもん！」	that's what Yuusuke-san always says!"
+SCN801.SDT	03f11	0	d240	「それになにその古臭い眼鏡。	"And what's with those old-fashioned glasses?
+SCN801.SDT	03f4c	0	d241	そんなのでダサ萌え目指そうって魂胆自体が萌え心からは遠いのよ！」	Trying to go for dorky-cute with those is the very opposite of moe!"
+SCN801.SDT	03fd7	0	d242	「小物の話するんだったら包帯なんてマニアックなの使ってる時点で	"If we're talking accessories, the moment you went for something as niche as bandages,
+SCN801.SDT	04034	0	d243	香奈子ちゃんの方が策士策に溺れすぎだよ！」	you outsmarted yourself, Kanako-chan!"
+SCN801.SDT	040a5	0	d244	「私の包帯は広く万民へのアピールであって	"My bandages are an appeal to the masses,
+SCN801.SDT	040ee	0	d245	あなたの眼鏡みたいに主人公落とすためだけのグッズじゃないの！」	not some gimmick just for seducing the protagonist like your glasses!"
+SCN801.SDT	0414d	0	d246	「私の眼鏡も幅広い層へのアピールだよ！？	"My glasses appeal to a wide audience too!
+SCN801.SDT	04194	0	d247	　眼鏡が一人いないと買わないっておっしゃるユーザーさんも多いのーーー！！」	Lots of users say they won't buy a game without at least one girl in glasses!!"
+SCN801.SDT	04194	1	d248	　なんの話ですか。	What are we even talking about?
+SCN801.SDT	04211	0	d249	「そんなことはどうでもいいの！　祐介は私のものなのーーーー！！！」	"None of that matters! Yuusuke is miiiine!!!"
+SCN801.SDT	042a2	0	d250	「負けないよー！　控えおろうこのサブヒロイン～～～～～！！！」	"I won't lose! Bow down, you sub-heroine!!!"
+SCN801.SDT	042a2	1	d251	　睨みあう竜と虎。	The dragon and the tiger glare at each other.
+SCN801.SDT	042a2	2	d252	　ああモテる男は辛いよ。	Ah, it's tough being popular.
+SCN801.SDT	042a2	3	d253	　などと言ってる場合ではない。	This is no time to be saying things like that.
+SCN801.SDT	042a2	4	d254	　助けて。	Help.
+SCN801.SDT	042a2	5	d255	　助けて誰かー。	Somebody help meee.
+SCN801.SDT	0440d	0	d256	「…あ、祐くんまだ居たんだー！」	"...Oh, Yuu-kun, you're still here!"
+SCN801.SDT	0440d	1	d257	　…「誰か」とか言うから一番呼んではいけない人を呼んでしまいました～。	...Because I said "somebody," I've summoned the one person I absolutely shouldn't have.
+SCN801.SDT	04496	0	d258	「部活、今日はなんか早く終わってね、一緒に帰…	"Club practice ended kinda early today, so let's go home togeth...
+SCN801.SDT	04511	0	d259	　あれ？　なにしてるの？　なにこの夜の桶狭間みたいな決戦でござるって雰囲気」	Huh? What's going on? Why does this feel like a night battle at Okehazama?"
+SCN801.SDT	045a8	0	d260	「沙織、今ちょっと立て込んでるの。黙って帰ってくれない？」	"Saori, we're a little busy right now. Could you just go home quietly?"
+SCN801.SDT	0462d	0	d261	「そうです。邪魔しないでいただけますか」	"That's right. Would you please not get in the way?"
+SCN801.SDT	04676	0	d262	「あーはいはいわかりましたー。	"Okay, okay, I get it.
+SCN801.SDT	046b5	0	d263	　じゃ邪魔しないように祐くんだけ戴いて帰りマース。	So, so I don't get in the way, I'll just take Yuu-kun and go home.
+SCN801.SDT	04708	0	d264	　では！」	Bye!"
+SCN801.SDT	0473f	0	d265	「「それを邪魔っていうの！！」」	"That's getting in the way!!"
+SCN801.SDT	047a6	0	d266	「…修羅場ってわけね。祐くん、困ってる？」	"...So it's a showdown, huh. Yuu-kun, are you in trouble?"
+SCN801.SDT	047a6	1	d267	「すごく困ってる」	"Big trouble."
+SCN801.SDT	04809	0	d268	「じゃ仲間に入れてもらっていい？」	"Then can I join in?"
+SCN801.SDT	04809	1	d269	　前の問いの意味は？	What was the point of the first question?
+SCN801.SDT	0488a	0	d270	「ええいいわよ。この際はっきり決着つけましょ」	"Sure, why not. Let's settle this once and for all."
+SCN801.SDT	048db	0	d271	「望むところです！」	"Bring it on!"
+SCN801.SDT	0493a	0	d272	「ふふん。包帯と眼鏡なんかに負けないわよ」	"Hmph. I won't lose to bandages and glasses."
+SCN801.SDT	04985	0	d273	「言うわねバカのくせに」	"Big words for an idiot."
+SCN801.SDT	049e8	0	d274	「ちょっ、そ、そんな設定無いよ！？」	"Wha, th-that's not part of my character setup!"
+SCN801.SDT	04a2d	0	d275	「じゃ賢いの？」	"So you're smart, then?"
+SCN801.SDT	04a88	0	d276	「へ？　えー…そんな設定もないと思うけど…	"Huh? Um... I don't think that's in my setup either...
+SCN801.SDT	04ad1	0	d277	なにぶん元が古いので正確な資料がなくて…」	the original's so old, there aren't any reliable reference materials..."
+SCN801.SDT	04b46	0	d278	「原画すら見つからない会社ですからね」	"It's a company that can't even find its own original art."
+SCN801.SDT	04bb3	0	d279	「じゃバカでいいじゃない。だって赤いバカよ？	"Then you're an idiot, fine. I mean, you're a red idiot, right?
+SCN801.SDT	04c00	0	d280	　つまり３倍バカ。すごーい沙織すごーい」	So, three times the idiot. Wow, Saori, amazing."
+SCN801.SDT	04c73	0	d281	「きー！」	"Grrr!"
+SCN801.SDT	04cc8	0	d282	「香奈子ちゃんそれはあまりに酷いよ、せめてハサミぐらいで」	"Kanako-chan, that's way too mean. At least call her a tool. Tools are useful."
+SCN801.SDT	04d4d	0	d283	「それもヤだなあ…。	"I don't like that either...
+SCN801.SDT	04dac	0	d284	　あれ？　でもさ、結局祐くんは瑞穂ちゃんと香奈子だとどっちが好きなの？」	Huh? But wait, in the end, who does Yuu-kun like more, Mizuho-chan or Kanako?"
+SCN801.SDT	04e3f	0	d285	「それがわからないからもめてるの。５倍バカに格上げしようか？」	"We're fighting because we don't know. Shall I upgrade you to five times the idiot?"
+SCN801.SDT	04e9a	0	d286	「訊けばいいじゃん」	"Just ask him."
+SCN801.SDT	04f3d	0	d287	「「あっ…」」	"Ah..."
+SCN801.SDT	04f3d	1	d288	　さすが沙織ちゃんだ。早くもそこに気づいたか。	That's Saori-chan for you. She caught on to that already.
+SCN801.SDT	04fc8	0	d289	「なるほど…バカならではのシンプルなアイディアを考えついたわね」	"I see... Only an idiot could come up with such a simple idea."
+SCN801.SDT	05053	0	d290	「バカとなんとかは使いよう、って言うもんね！」	"Like they say, it's all in how you use an idiot!"
+SCN801.SDT	050cc	0	d291	「あんたらの方がバカだ！！」	"You two are the idiots!!"
+SCN801.SDT	050cc	1	d292	　それは沙織ちゃんが正しい。	Saori-chan's right about that.
+SCN801.SDT	0514f	0	d293	「…てことで祐くん」	"...So, Yuu-kun."
+SCN801.SDT	0514f	1	d294	　どきー。	*Ba-dump!*
+SCN801.SDT	05194	0	d295	「早速だけど、結論から行こうよ！	"Let's get right to it and start with the conclusion!
+SCN801.SDT	051d5	0	d296	　本当はこの三人のうち誰が好きなの！？	Which of the three of us do you really like?!
+SCN801.SDT	0521c	0	d297	　誰が、一番、好きなの！？	Who do you like the most?!
+SCN801.SDT	05281	0	d298	　さあ答えて！	Come on, answer!
+SCN801.SDT	052b0	0	d299	　さあさあさあさあさあ！！！」	Come on, come on, come on, come on, come on!!!"
+SCN801.SDT	052d3	0	d300	「あ、あの、えーと、三」	"Ah, um, well, all thr..."
+SCN801.SDT	05338	0	d301	「『三人とも魅力的だから決められない』	"'All three of you are so charming I can't decide,'
+SCN801.SDT	05369	0	d302	　とかそんなの駄目ですよ」	that kind of answer is not allowed."
+SCN801.SDT	05369	1	d303	「じゃ、じゃあ椅子取りゲームで」	"Th-then let's play musical chairs."
+SCN801.SDT	053f2	0	d304	「出撃メカ決めてどうすんの」	"What, are you picking which mecha to sortie?"
+SCN801.SDT	053f2	1	d305	「あう」	"Ugh."
+SCN801.SDT	05465	0	d306	「さあどうする、祐くん！」	"So what'll it be, Yuu-kun!"
+SCN801.SDT	054ca	0	d307	「祐介さん！」	"Yuusuke-san!"
+SCN801.SDT	05523	0	d308	「祐介！」	"Yuusuke!"
+SCN801.SDT	05532	0	d309	　煮詰まった。	I'm stuck.
+SCN801.SDT	05532	1	d310	　完全に煮詰まった。	Completely stuck.
+SCN801.SDT	05532	2	d311	　た、確かに悪いのは僕のような気もしなくはないけど、こんな可愛い女の子達に迫られちゃフツーの男の子は選びようなんかないじゃん。ていうことは悪いのは僕じゃなくて、えと、ほら、だからその、えー、まったくもって、なにがなんだか、いわゆるひとつの、あのそのこのどの…	S-sure, I can't say I don't feel like I'm the one to blame, but when such cute girls come at you like this, no normal guy could possibly choose. Which means it's not my fault, it's, um, you know, so, well, uh, totally, I don't even know anymore, what you might call, um, this, that, the other...
+SCN801.SDT	05532	3	d312	　誰かー。	Somebody.
+SCN801.SDT	05532	4	d313	　誰か助けてー。	Somebody help meee.
+SCN801.SDT	05716	0	d314	「呼んだかねマーーーイ・リトル・スイーーーーーーートハーーーーーーーートッ！！」	"Did you call, my liiiittle sweeeeeeeetheaaaaaaart?!"
+SCN801.SDT	05787	0	d315	　…「誰か」とか言うからまた一番呼んではいけない人を召喚してしまいましたーーー。	...Because I said "somebody," I've summoned the one person I absolutely shouldn't have, agaiiin.
+SCN801.SDT	0582f	0	d316	「一番呼んではいけない人を呼んだわね…」	"You called the one person you absolutely shouldn't have..."
+SCN801.SDT	0582f	1	d317	「ご、ごめん。月島先輩、あの、これは個人的な問題なんで、テキトーに解決しますからどうぞお構いなく…」	"S-sorry. Tsukishima-senpai, um, this is a personal matter, so I'll sort it out somehow, please don't trouble yourself..."
+SCN801.SDT	0591d	0	d318	「否！	"Nay!
+SCN801.SDT	05944	0	d319	　否！　否！　否！　否！　否ッ！！」	Nay! Nay! Nay! Nay! Naaay!!"
+SCN801.SDT	05944	1	d320	　あー…駄目だ。	Ah... it's hopeless.
+SCN801.SDT	05944	2	d321	　盛り上がっちゃってる。	He's all fired up.
+SCN801.SDT	059df	0	d322	「なんだねそのしけたツラは。	"What's with that gloomy face?
+SCN801.SDT	05a1e	0	d323	この偉大なる大生徒会長閣下様が直々に貴様らを助けてやろうと遠路はるばるお忙しい中はせ参じたと言うのに！！」	His Supreme Excellency the Great Student Council President has personally come all this way, busy as he is, to save you lot!!"
+SCN801.SDT	05a1e	1	d324	「ホントですか～？　だって会長あんま僕にいい印象持ってないでしょ～？」	"Really? But you don't have a very good impression of me, do you, President?"
+SCN801.SDT	05af3	0	d325	「無論貴様などどーなろーと知ったこっちゃーないのだが、	"Of course, I couldn't care less what happens to you,
+SCN801.SDT	05b48	0	d326	このような風紀の乱れを正すこと、学園の安寧秩序を守ること、これこそが我が生きがい！　それこそが我が人生！」	but correcting such disorder in public morals, protecting the peace and order of the academy, that is my reason for living! That is my life!"
+SCN801.SDT	05c0a	0	d327	「やったこと全部綺麗サッパリ忘れてるわね…」	"He's completely forgotten everything he did..."
+SCN801.SDT	05c0a	1	d328	「忘れるように頑張ったんだけどね」	"I tried hard to forget it too."
+SCN801.SDT	05c0a	2	d329	　ある意味で一番幸せな人だなあ…。	In a way, he's the happiest person of all...
+SCN801.SDT	05ccf	0	d330	「会長、ではこの状態を打破するよい案があるのですね？」	"President, then you have a good idea to break this deadlock?"
+SCN801.SDT	05ccf	1	d331	　瑞穂ちゃん、将来は福祉関係の職に就くといいよ。	Mizuho-chan, you should go into social work when you grow up.
+SCN801.SDT	05ccf	2	d332	　きっと向いてる。	I'm sure you'd be good at it.
+SCN801.SDT	05dce	0	d333	「もてぃろんだ！！　そうそれこそ機会均等実力競争…	"Obviously!! Yes, nothing but equal opportunity, a contest of skill...
+SCN801.SDT	05e23	0	d334	　コンペティション！！」	A COMPETITION!!"
+SCN801.SDT	05f2c	0	d335	「勝負…ってことだね」	"A contest... you mean."
+SCN801.SDT	05fd1	0	d336	「イエース・アイ・ドゥ！」	"Yes, I do!"
+SCN801.SDT	0600d	0	d337	　ヒュオオオオオオオオ…。	*Whoooooooosh...*
+SCN801.SDT	0600d	1	d338	　不気味に風が巻いた。	An eerie wind whirls.
+SCN801.SDT	0600d	2	d339	　教室なのに。	Even though we're in a classroom.
+SCN801.SDT	0600d	3	d340	　黙り込む三人の迫力が、緊迫の度を高めていく。	The intensity of the three silent girls raises the tension higher and higher.
+SCN801.SDT	0600d	4	d341	　これが果たしてエロゲーか。	Is this really an eroge?
+SCN801.SDT	060f2	0	d342	「でどんな勝負？　フェラチオ勝負とか？」	"So what kind of contest? A blowjob contest?"
+SCN801.SDT	060f2	1	d343	　エロゲーだった。	It is an eroge.
+SCN801.SDT	06177	0	d344	「かっ、香奈子ちゃんあまりにもダイレクトな表現は。	"K-Kanako-chan, such a direct expression is...
+SCN801.SDT	061cc	0	d345	我々は夢を売る仕事であって」	We're in the business of selling dreams."
+SCN801.SDT	0626b	0	d346	「なにをゆーとるのだ副会長、このゲームは爽やかなほのぼの学園ラブコメディだぞ。	"What are you saying, Vice President? This game is a refreshing, heartwarming school romantic comedy.
+SCN801.SDT	062d8	0	d347	そんなエロ単語口に出すのも恥ずかしい」	I'm embarrassed to even say such a lewd word."
+SCN801.SDT	062d8	1	d348	「そんなアホ言うのはこの口かこの鬼畜の口か」	"Is this the mouth that says such stupid things, this fiend's mouth?"
+SCN801.SDT	06379	0	d349	「あがががが」	"Agagagaga."
+SCN801.SDT	063e3	0	d350	「そそ。そもそも祐くん淡泊だから三発も持たないよ」	"Right, right. Besides, Yuu-kun's got no stamina, he wouldn't last three rounds."
+SCN801.SDT	06460	0	d351	「だから沙織ちゃんもダイレクト表現は」	"Saori-chan, you too, the direct expressions..."
+SCN801.SDT	0648b	0	d352	「えっ、淡泊かな！？　そりゃ回数はさほどじゃないけどその分一回一回濃くしてるじゃん！　ねえ瑞穂ちゃん！？」	"Huh, no stamina?! Sure, I don't do it that many times, but I make every single time count to make up for it! Right, Mizuho-chan?!"
+SCN801.SDT	06542	0	d353	「しっ、知りませんっ！！」	"I-I wouldn't know!!"
+SCN801.SDT	065a7	0	d354	「私は悪くないと思うけど」	"I don't think it's bad."
+SCN801.SDT	065a7	1	d355	「さっすが香奈子ちゃん優しいなあ」	"As expected of Kanako-chan, you're so kind."
+SCN801.SDT	06608	0	d356	「パワー・スピード・テクニック・スタミナ、いずれも平凡特記事項無しだけど、それを補って余りある甘い言葉が	"Power, speed, technique, stamina, all average, nothing worth noting, but the sweet words more than make up for it...
+SCN801.SDT	0669f	0	d357	…ポッ」	*blush*"
+SCN801.SDT	0669f	1	d358	「いずれも平凡…」	"All average..."
+SCN801.SDT	06704	0	d359	「甘い言葉なんてかけてもらったことないよー！」	"He's never said anything sweet to me!"
+SCN801.SDT	06704	1	d360	「嘘だあ、いつも言ってるじゃないかあ、さおりん夢中になってて聞いてないだけだよ！！」	"Liar, I always do! You're just too into it to hear me, Saorin!!"
+SCN801.SDT	067d7	0	d361	「えっ…そうなの？」	"Huh... really?"
+SCN801.SDT	06836	0	d362	「えっ、私なんかそれしか聞いてませんよ！？	"Huh, that's all I ever listen to!
+SCN801.SDT	0687f	0	d363	　ていうか祐介さんのえっちってそれ『だけ』がウリじゃないですか！なんてもったいない！	I mean, that's the 'only' selling point of Yuusuke-san's lovemaking! What a waste!
+SCN801.SDT	068f2	0	d364	　逆に言うとそれ無しでも楽しめるなんて沙織ちゃんエライよ！」	Then again, Saori-chan, it's amazing you can enjoy it without that!"
+SCN801.SDT	068f2	1	d365	「『だけ』って…みずぴーもヒドイよ…」	"'Only'... Mizupii, you're mean too..."
+SCN801.SDT	069a3	0	d366	「ご、ごめんなさい」	"S-sorry."
+SCN801.SDT	069fe	0	d367	「そ、そうだったんだ…い、今まで随分損してきたんだ…」	"S-so that's how it was... I-I've been missing out all this time..."
+SCN801.SDT	069fe	1	d368	「でも下から見てる限り沙織ちゃんいつもかなりお楽しみだけど」	"But from what I see from down below, Saori-chan, you're always having plenty of fun."
+SCN801.SDT	06ac1	0	d369	「下から言うなあ！！　いっつも乗っかってるみたいに聞こえるでしょお！？」	"Don't say 'from down below'!! It makes it sound like I'm always on top!"
+SCN801.SDT	06ac1	1	d370	「その通りじゃん！」	"Well, you are!"
+SCN801.SDT	06b6c	0	d371	「だって好きだもん乗っかるの！」	"Because I like being on top!"
+SCN801.SDT	06b6c	1	d372	「開き直るな！」	"Don't get defensive!"
+SCN801.SDT	06be7	0	d373	「あ、でも対面座位で胸回りとかぺろぺろ舐められるのたまんないわよね～」	"Ah, but sitting face to face and having him lick all around your chest is irresistible, isn't it?"
+SCN801.SDT	06c7a	0	d374	「だから二人ともダイレクトな表現はー。我々は愛を売る仕事であってー」	"Like I said, you two, the direct expressions... We're in the business of selling love..."
+SCN801.SDT	06d09	0	d375	「それがね聞いてよ香奈子、祐くんったらね、その辺に顔もってってあ、そういうのかなーとか思ったら違うの、	"About that, listen, Kanako, Yuu-kun brings his face down there and I think, oh, so that's what he wants, but no,
+SCN801.SDT	06d8e	0	d376	下からほっぺで胸持ち上げて『たぷんたぷんたぷーん』とか言って遊ぶだけなの！！」	he just lifts my breasts with his cheeks from underneath and plays with them going 'boing, boing, boiiing'!!"
+SCN801.SDT	06e27	0	d377	「それは我々に対する挑戦と受け取っていいのかしら」	"May I take that as a challenge to the rest of us?"
+SCN801.SDT	06e76	0	d378	「あのー…エロばな盛り上がってるところすみませんがーそろそろ本題にー」	"Um... sorry to interrupt while the dirty talk is heating up, but could we get back to the main topic..."
+SCN801.SDT	06f09	0	d379	「あ、ごめんなさい」	"Ah, sorry."
+SCN801.SDT	06f09	1	d380	「もうこのままテキトーにエロ話してみんなでファミレスでご飯食べて帰りません？」	"Why don't we just keep chatting about dirty stuff, all go eat at a family restaurant, and go home?"
+SCN801.SDT	0701c	0	d381	「「「だめーーーーー！！！」」」	"NOOOOOOO!!!"
+SCN801.SDT	0701c	1	d382	「あうう…」	"Ugh..."
+SCN801.SDT	070d7	0	d383	「ヨロシイカナ？	"Are you ready?
+SCN801.SDT	0710a	0	d384	　えー、さて勝負の方法だが！	Now then, as for the method of the contest!
+SCN801.SDT	07147	0	d385	　ずばり、学園ラブコメで勝負といえば王道中の王道、　そうそれは…	Simply put, when it comes to contests in school romantic comedies, the classic of all classics, yes, it is...
+SCN801.SDT	071d2	0	d386	　お料理対決ッ！！！」	A COOKING SHOWDOWN!!!"
+SCN801.SDT	072a6	0	d387	「「「「えーーーーーー」」」」	"Ehhhhhhh..."
+SCN801.SDT	072a6	1	d388	　三人の口からさも嫌そ～な<R怨嗟|えんさ>の声が漏れた。	A groan of resentment leaks from the three girls' mouths, as if they hate the idea.
+SCN801.SDT	072a6	2	d389	　もちろん僕も加勢する。	Of course, I join in too.
+SCN801.SDT	0731f	0	d390	「この三人だ、ツラはいいがどー見ても料理なんてやったことも無さそうな連中ではないか。下手なもの喰わされるとどうなるかわかったもんじゃない。	These three may have pretty faces, but they don't look like they've ever cooked in their lives. Who knows what'll happen if they feed me something awful.
+SCN801.SDT	0731f	1	d391	　嫌だ。まだ死ぬのは嫌だ。	No. I don't want to die yet.
+SCN801.SDT	0731f	2	d392	　助けて。助けて誰かー。	Help. Somebody help meee.
+SCN801.SDT	0731f	3	d393	　準備とかも大変そうだしそもそも得手不得手で公平じゃないですよ、その勝負」	"Preparations sound like a lot of work, and it isn't fair since some people are better at it than others, that contest."
+SCN801.SDT	0747e	0	d394	「祐くん心の声漏れ過ぎ！！」	"Yuu-kun, your inner voice is leaking out way too much!!"
+SCN801.SDT	074e1	0	d395	「でも悔しいけど祐介の言うとおりよ。	"As much as it pains me, Yuusuke's right.
+SCN801.SDT	07528	0	d396	　お箸より重い物持ったこと無い私と、バレーボールより軽い物持ったこと無い沙織じゃ、	I've never held anything heavier than chopsticks, and Saori's never held anything lighter than a volleyball.
+SCN801.SDT	07599	0	d397	普段ドジっ娘を気取りながらことこういう話になると変に小器用そうな瑞穂の敵じゃないわ」	We'd be no match for Mizuho, who always acts like a klutz but suddenly gets weirdly handy whenever this kind of thing comes up."
+SCN801.SDT	07638	0	d398	「なんかひっかかる言い方～」	"That sounds kind of backhanded."
+SCN801.SDT	076df	0	d399	「フフフ…その辺に抜かりはない。イコールコンディション徹底のために、ただのお料理対決ではないッ！	"Heh heh heh... I've thought of everything. To ensure equal conditions, it won't be just any cooking showdown!
+SCN801.SDT	0778c	0	d400	　そう、それは…	Yes, it is...
+SCN801.SDT	077e7	0	d401	　『ザ★おにぎり対決』ッ！！」	THE ★ ONIGIRI SHOWDOWN!!"
+SCN801.SDT	0781f	0	d402	「む」	"Hm."
+SCN801.SDT	0786e	0	d403	「お」	"Oh."
+SCN801.SDT	078bd	0	d404	「ん」	"Mm."
+SCN801.SDT	0790c	0	d405	「あ」	"Ah."
+SCN801.SDT	0790c	1	d406	　なるほど、おにぎりならかなりの条件が平等になる。さすがこんなんなっちゃう前は成績優秀でならした大生徒会長閣下だ。	I see, with onigiri, a lot of the conditions would be equal. That's His Supreme Excellency the Great Student Council President for you, who was famous for his excellent grades before he turned out like this.
+SCN801.SDT	07a13	0	d407	「この勝負、食材や製法、技術は問われない！	"In this contest, ingredients, methods and skills don't matter!
+SCN801.SDT	07a5e	0	d408	　創意工夫、すなわち愛の深さだけが勝負のカギとなるのだ！！	Creativity and ingenuity, in other words, the depth of your love, is the only key to victory!!
+SCN801.SDT	07ab9	0	d409	　さあどうする！	So, what will it be!
+SCN801.SDT	07aea	0	d410	　勝負に賭けて長瀬君の愛を受けるか！	Will you bet on this contest and receive Nagase's love?!
+SCN801.SDT	07b2f	0	d411	　あるいはうじうじと悩み惑う日々を繰り返すのか！	Or will you go on repeating days of moping and indecision?!
+SCN801.SDT	07b88	0	d412	　やるのか、やらないのかッ！！」	Will you do it, or won't you?!"
+SCN801.SDT	07c66	1	d413	　永遠に感じるような沈黙を破ったのは、意外にもこの人だった。	The one who breaks the silence, which seems to last forever, is surprisingly this person.
+SCN801.SDT	07cfb	0	d414	「わかった。やる」	"Okay. I'll do it."
+SCN801.SDT	07cfb	1	d415	　沙織ちゃん。一番こういうの苦手そうなのに…	Saori-chan. And she looks like the one who'd be worst at this kind of thing...
+SCN801.SDT	07d8a	0	d416	「要するにおにぎりっていうのは表現手段であって、愛がおっきければいいわけでしょ？	"Basically, an onigiri is just a means of expression, so all that matters is how big your love is, right?
+SCN801.SDT	07df9	0	d417	　それなら負けっこないもん！」	Then there's no way I'll lose!"
+SCN801.SDT	07e38	0	d418	「フッ…赤いバカはのんきでいいわね。	"Heh... Red idiots sure are carefree.
+SCN801.SDT	07e7b	0	d419	負けた時の呆然自失の表情が見てみたいわ」	I'd love to see your dumbfounded face when you lose."
+SCN801.SDT	07eee	0	d420	「だからバカ言うなー」	"Stop calling me an idiot!"
+SCN801.SDT	07eee	1	d421	　腕組みの香奈子ちゃんが<R啖呵|たんか>を切った。やる気十分だ。	Arms folded, Kanako-chan fires back. She's raring to go.
+SCN801.SDT	07f91	0	d422	「瑞穂は？　どうするの？　諦めても笑わないわよ」	"What about you, Mizuho? What will you do? I won't laugh if you give up."
+SCN801.SDT	0800e	0	d423	「笑わせないでください」	"Don't make me laugh."
+SCN801.SDT	08067	0	d424	　きらーん。瑞穂ちゃんの眼鏡が光った。	*Gleam.* Mizuho-chan's glasses flash.
+SCN801.SDT	08067	1	d425	　必要以上にカッコイイ。	Way cooler than necessary.
+SCN801.SDT	080ca	0	d426	「こんな勝負なら、もう勝ったも同然です」	"In a contest like this, I've as good as won already."
+SCN801.SDT	08139	0	d427	「瑞穂ちゃんも言うねー。だけどそのアバリィな胸じゃ祐くんは落ちないよ？」	"Big talk, Mizuho-chan. But you won't win Yuu-kun over with that ribby chest of yours."
+SCN801.SDT	081a4	0	d428	「アバリィってなに？」	"What do you mean, ribby?"
+SCN801.SDT	081db	0	d429	「アバラの浮き出るような薄い胸」	"A chest so flat you can see the ribs."
+SCN801.SDT	08246	0	d430	「そんなことないよ！	"That's not true!
+SCN801.SDT	08279	0	d431	　祐介さん、	Yuusuke-san
+SCN801.SDT	082a4	0	d432	『このごりごり感がたまらない』	always shouts 'I can't get enough of this bony feeling'
+SCN801.SDT	082e1	0	d433	っていつも擦りつけながら天井向いて叫んでるもん！！」	at the ceiling while he rubs against it!!"
+SCN801.SDT	08360	0	d434	「瑞穂が一番ダイレクトだよ…」	"Mizuho, you're the most direct one of all..."
+SCN801.SDT	08360	1	d435	　普段おとなしい人の方がいざとなると怖いなあ…。	The quiet ones are the scariest when it comes down to it...
+SCN801.SDT	083f9	0	d436	「あー、なんか燃えてきた燃えてきた。よーし、やるぞー！	"Ahh, I'm getting fired up, all fired up. Okay, let's do this!
+SCN801.SDT	08452	0	d437	　エレクトぉおおお！　いっぱぁあああああつ！！」	ERECT! ONE SHOOOT!!"
+SCN801.SDT	084a3	0	d438	「沙織もほら、また間違ってる」	"Saori, look, you got it wrong again."
+SCN801.SDT	0850c	0	d439	「十発？」	"Ten shots?"
+SCN801.SDT	08537	0	d440	「ファイト、ファイト」	"Fight, fight."
+SCN801.SDT	08598	0	d441	「あ、そか。　ファイトぉおおお！　じゅっぱあああああつ！！」	"Oh, right. FIIIGHT! TEN SHOOOTS!!"
+SCN801.SDT	08598	1	d442	　…無理です。	...I can't.
+SCN801.SDT	08605	0	d443	「てなことで会長さん、その勝負、やらせてもらいます」	"So, President, we'll take you up on that contest."
+SCN801.SDT	086ca	0	d444	「うむ、よろしい！！　それでは早速ではあるが理科準備室にお米その他食材を用意した！！	"Mm, very well!! Then, without further ado, I have prepared rice and other ingredients in the science prep room!!
+SCN801.SDT	0873d	0	d445	　ナウ今からコンペティションスタートでもよろしいかッ！？」	Shall we start the competition right here, right now?!"
+SCN801.SDT	087a4	0	d446	「「「もちろん！！！」」」	"Of course!!!"
+SCN801.SDT	087e6	0	d447	「それでは希望と夢となによりも胸一杯の愛をこめて	"Then, with hope, dreams and above all hearts brimming with love,
+SCN801.SDT	08837	0	d448	　スーペルなおにぎりををを…	make me some supeeerb onigiri...
+SCN801.SDT	088b4	0	d449	　アーレ・キュイジーーーヌッ！！」	ALLEZ CUISIIIINE!!"
+SCN801.SDT	08932	0	d450	「ハイッ！」	"Yes!"
+SCN801.SDT	0898f	0	d451	「はい！」	"Yes!"
+SCN801.SDT	089f3	0	d452	　三者三様の決意と決意、バチンバチンと火花が散った。	Three girls, three kinds of resolve, sparks flying and crackling between them.
+SCN801.SDT	08a76	0	d453	　退場していく三人。その背中は、燃えていた。	The three girls make their exit. Their backs are burning.
+SCN801.SDT	08aa7	0	d454	「…なんだかえらいことになっちゃったなあ…」	"...Things have gotten pretty crazy..."
+SCN801.SDT	08b20	0	d455	「電波を使いすぎるからこうなるのぢゃ。自業自得ぢゃのお。おほーほほほほほほほ」	"This is what happens when you use your signals too much. You brought it on yourself. Ohohohohohohoho."
+SCN801.SDT	08b20	1	d456	「またそんな棚上げを見せつけるのはこの口かこの阿呆の口か」	"Is this the mouth that keeps shamelessly passing the buck, this fool's mouth?"
+SCN801.SDT	08bf7	0	d457	「んがががががが」	"Ngagagagagaga."
+SCN801.SDT	08c33	0	d458	　あ。電波といえば…。	Ah. Speaking of signals...
+SCN801.SDT	08c33	1	d459	　あれ？	Huh?
+SCN801.SDT	08c33	2	d460	　ひょっとして…これって。	Could it be... that this is...
+SCN801.SDT	08c33	3	d461	　ははーん…もしや…。	Ah-ha... Don't tell me...
+SCN801.SDT	08cec	0	d462	「できましたっ！！」	"Done!!"
+SCN801.SDT	08d23	0	d463	「早っ！！」	"That was fast!!"
+SCN801.SDT	08d7a	0	d464	「祐介さんほどじゃないですけど！」	"Not as fast as you, Yuusuke-san!"
+SCN801.SDT	08d7a	1	d465	「なんだよそれー」	"What's that supposed to mean?"
+SCN801.SDT	08e0e	0	d466	「ヨロシイ！　ともかくもさっそくそこなる賞品のジャッジメントを仰げば尊しと参ろうではないか！！」	"Very well! In any case, let us immediately request the judgment of the prize standing over there!!"
+SCN801.SDT	08eca	0	d467	「はいっ！！」	"Yes!!"
+SCN801.SDT	08eca	1	d468	「僕は賞品ですか…はいはい、わかりました。	"So I'm the prize... Fine, fine, I get it.
+SCN801.SDT	08eca	2	d469	　では…」	Well then..."
+SCN801.SDT	08f19	0	d470	　な、なんだか改めてこうなるとドキドキするな。	S-somehow, now that it's actually happening, my heart is pounding.
+SCN801.SDT	08f19	1	d471	　瑞穂ちゃんお手製のおにぎりへの、たっぷりの期待とちょっぴりの不安、そして僕を見つめる彼女の熱い視線のせいだ。ま、しかし瑞穂ちゃんといえば我々の中では一番の常識人、滅多なことには…。	It's because of my high hopes and slight unease about Mizuho-chan's homemade onigiri, and her hot gaze on me. Well, Mizuho-chan is the most sensible one among us, so nothing too crazy should...
+SCN801.SDT	0902d	0	d472	「おおっ！！」	"Ooh!!"
+SCN801.SDT	0905e	0	d473	「…えへへ」	"...Ehehe."
+SCN801.SDT	0905e	1	d474	　そこにはなんとも可愛らしい、色とりどり形とりどりの素敵なおにぎり達が並んでいる。まん丸、三角、俵型。錦糸卵、青海苔、おぼろ昆布…そんな中、一際目をひくピンク色ハート型のそれに手を出してみた。	Lined up there are adorable, wonderful onigiri of every color and shape. Round, triangular, cylindrical. Kinshi tamago, aonori, oboro konbu... Among them, I reach for the pink heart-shaped one that stands out most.
+SCN801.SDT	0905e	2	d475	　…ぱく。	...*Munch.*
+SCN801.SDT	0905e	3	d476	　周囲を彩る桜デンブのほのかな甘みと、軽く塩の利いたご飯とのコンビネーションがなかなかいい。	The faint sweetness of the sakura denbu coating it goes surprisingly well with the lightly salted rice.
+SCN801.SDT	091b9	0	d477	「ど、どうです？」	"H-how is it?"
+SCN801.SDT	091b9	1	d478	「…うん。なかなか」	"...Mm. Not bad."
+SCN801.SDT	09206	0	d479	「よかった～。祐介さん甘いの駄目かな、と思って紅鮭と悩んだんですけど、正解でした～」	"Thank goodness. I wasn't sure if you liked sweet things, so I was torn between that and red salmon, but I made the right choice."
+SCN801.SDT	09206	1	d480	「ははは」	"Hahaha."
+SCN801.SDT	0926d	0	d481	　…もぐもぐ。	...*Chew, chew.*
+SCN801.SDT	0926d	1	d482	　お、中にもちゃんと具が。これも桜色だ。うん。フツーのおにぎりといえばフツーのおにぎりなんだけど、瑞穂ちゃんの笑顔も込みで、９０点ぐらいあげガリッ。	Oh, there's a filling inside too. It's cherry-pink as well. Yeah. As onigiri go, it's an ordinary onigiri, but counting Mizuho-chan's smile, I'll give it about 90 points-*crunch*.
+SCN801.SDT	0926d	2	d483	　ガリ？	Crunch?
+SCN801.SDT	0926d	3	d484	　…ボリ…ポリ…。	...*Crunch*... *crunch*...
+SCN801.SDT	0926d	4	d485	　いやーーーな予感がする。これは…。	I have a reeeally bad feeling about this. This is...
+SCN801.SDT	0926d	5	d486	　………ネチョ。	.........*Squish.*
+SCN801.SDT	09378	0	d487	　…ザ・ストロベリーチョコ…。	...Strawberry chocolate...
+SCN801.SDT	093f5	0	d488	「さあ長瀬君ファイナル採点！！」	"Now, Nagase, your final score!!"
+SCN801.SDT	093f5	1	d489	「…さっ、採点なんかいいじゃないすか、勝者さえ決まれば」	"...W-who needs scores? As long as we decide the winner."
+SCN801.SDT	0949e	0	d490	「なるほど！！　最後までドキドキとワクワクを引っ張ろうという素晴らしい魂胆だな！　よっ！　男前！」	"I see!! A splendid plan to drag out the thrills and suspense till the very end! Bravo! What a man!"
+SCN801.SDT	0955c	0	d491	「さすがです！」	"Just as I'd expect!"
+SCN801.SDT	0955c	1	d492	　瑞穂ちゃんのこの笑顔を前に	Faced with Mizuho-chan's smile,
+SCN801.SDT	0955c	2	d493	　「２点」	"2 points,"
+SCN801.SDT	0955c	3	d494	　とか言える男がいれば見てみたい。	I'd like to see the man who could say that.
+SCN801.SDT	095dd	0	d495	「ささ、遠慮無くもう一つ。この錦糸卵の星形とか自信作ですよ！」	"Come on, have another, don't be shy. I'm really proud of this star-shaped one with kinshi tamago!"
+SCN801.SDT	095dd	1	d496	「具はバナナ？」	"Is the filling banana?"
+SCN801.SDT	0967c	0	d497	「ど、どうしてわかるんですか！？　祐介さんエスパー！？」	"H-how did you know?! Are you psychic, Yuusuke-san?!"
+SCN801.SDT	0967c	1	d498	　いやまあ、そう言われりゃそうなんだけど。	Well, I guess if you put it that way.
+SCN801.SDT	096e9	0	d499	「ま、あの、お腹いっぱいになっちゃうと不公平になるし…」	"W-well, um, if I get full, it won't be fair..."
+SCN801.SDT	0977f	0	d500	「その通りだよ！　次はわたし！」	"That's right! My turn next!"
+SCN801.SDT	097fb	0	d501	「おお！　次のチャレンジャーは新城君か！！」	"Oh! The next challenger is Shinjo!!"
+SCN801.SDT	097fb	1	d502	　この時ほど沙織ちゃんが頼もしく感じたことはない。	I've never felt Saori-chan was so reliable as I do now.
+SCN801.SDT	097fb	2	d503	　本編でスパイクが飛んできた時よりもそう感じた。	Even more than when that spike came flying at me in the main story.
+SCN801.SDT	098b2	0	d504	「さあ早速テイスティング・タイム！！」	"Now, without delay, tasting time!!"
+SCN801.SDT	09934	0	d505	「じゃ～～～～ん！！」	"Ta-daaaaaa!!"
+SCN801.SDT	0997e	0	d506	　スパイクが飛んできた。	The spike comes flying.
+SCN801.SDT	0997e	1	d507	　遠近法のおかしいそのおにぎりのサイズそれは…バレーボール大。	The size of that onigiri, which throws off all sense of perspective, is... the size of a volleyball.
+SCN801.SDT	0997e	2	d508	「ていうか何これ！？」	"Wait, what is this?!"
+SCN801.SDT	09a15	0	d509	「おにぎり！」	"An onigiri!"
+SCN801.SDT	09a15	1	d510	「いやそれはわかってるけど！」	"No, I know that, but!"
+SCN801.SDT	09a66	0	d511	「愛の深さを大きさで表してみました！	"I tried to show how deep my love is with how big it is!
+SCN801.SDT	09aab	0	d512	　あ、でも大丈夫！　たかだか一升ぐらいしかお米使ってないから！」	Oh, but don't worry! I only used about one shou of rice!"
+SCN801.SDT	09aab	1	d513	「たかだか一升…」	"Only one shou..."
+SCN801.SDT	09b06	0	d514	　…ましかし冷静になればただ大きなだけと考えられなくもない。	...Well, if I calm down and think about it, I suppose it's just big.
+SCN801.SDT	09b06	1	d515	両手で抱えるとずっしり重い。	Held in both hands, it's really heavy.
+SCN801.SDT	09b06	2	d516	さすが1.8リッター。	That's 1.8 liters for you.
+SCN801.SDT	09b06	3	d517	やむなくその巨大おにぎりに、齧りついてみる。	With no other choice, I take a bite of the giant onigiri.
+SCN801.SDT	09b06	4	d518	　はぐ。	*Chomp.*
+SCN801.SDT	09b06	5	d519	　…たべにくい…。	...It's hard to eat...
+SCN801.SDT	09b06	6	d520	　はぐ。	*Chomp.*
+SCN801.SDT	09b06	7	d521	　…ばかぢからでカチカチににぎってあるし…。	...She squeezed it rock-hard with that monstrous strength of hers...
+SCN801.SDT	09b06	8	d522	　はぐ。	*Chomp.*
+SCN801.SDT	09b06	9	d523	　…ほっぺごはんだらけ…。	...My cheeks are covered in rice...
+SCN801.SDT	09c4a	0	d524	「どお？　どお？　おいし？」	"Well? Well? Is it good?"
+SCN801.SDT	09c4a	1	d525	「うん、まあ…」	"Yeah, well..."
+SCN801.SDT	09c9d	0	d526	「ふふふ、まだまだあたしの『インフィニティおにぎり』の真の実力が発揮されていないわね。	"Hehehe, the true power of my 'Infinity Onigiri' hasn't been unleashed yet.
+SCN801.SDT	09d16	0	d527	これからよ、勝負は。中身で勝負！」	The contest starts now. It's what's inside that counts!"
+SCN801.SDT	09d16	1	d528	　中身、ということはまたヘンテコな具か…。	Inside, meaning another weird filling...
+SCN801.SDT	09d16	2	d529	　僕は慎重にその『インフィニティおにぎり』を食べ進めた。	I carefully work my way through the 'Infinity Onigiri.'
+SCN801.SDT	09d16	3	d530	　…が、かなり食べてもそれらしいものは出てこない。	...But even after eating quite a lot, nothing like a filling comes out.
+SCN801.SDT	09ddd	0	d531	「もぐもぐ…沙織ちゃん、これって具は…」	"*Munch, munch*... Saori-chan, about the filling..."
+SCN801.SDT	09e28	0	d532	「あれ？　まだ出てこない？」	"Huh? It hasn't come out yet?"
+SCN801.SDT	09e28	1	d533	「うんもぐもぐ」	"Nope. *Munch, munch.*"
+SCN801.SDT	09e79	0	d534	「ソフトボールサイズのおにぎりが具なんだけど」	"The filling is a softball-sized onigiri."
+SCN801.SDT	09e79	1	d535	「わかるか！！」	"How would I know that?!"
+SCN801.SDT	09e79	2	d536	　なるほど『<R無限|インフィニティ>おにぎり』だ。	Now I see why it's the 'Infinity Onigiri.'
+SCN801.SDT	09ef4	0	d537	　…だがしかしまあ、味は普通だった。	...But anyway, it tasted ordinary.
+SCN801.SDT	09ef4	1	d538	　食べくたびれた僕はその物体をそっと置いた。	Worn out from eating, I gently put the thing down.
+SCN801.SDT	09f6b	0	d539	「あ、祐くん、まだその先だよ！	"Ah, Yuu-kun, there's more after that!
+SCN801.SDT	09fac	0	d540	そのソフトボールサイズの中にちゃんとビックリするような具が入ってて！」	Inside that softball-sized one, there's a really surprising filling!"
+SCN801.SDT	09fac	1	d541	「ピンポン球サイズのおにぎり？」	"A ping-pong-ball-sized onigiri?"
+SCN801.SDT	0a037	0	d542	「どおしてわかったの！？　祐くんひょっとしてエスパー！？」	"How did you know?! Yuu-kun, are you psychic?!"
+SCN801.SDT	0a037	1	d543	　やっぱ２点かな…。	Guess it's 2 points after all...
+SCN801.SDT	0a0e8	0	d544	「ふふふ…学生のお遊びね」	"Hehehe... Child's play."
+SCN801.SDT	0a0e8	1	d545	　不敵な笑いと共にラスト・チャレンジャーが現れた。	The last challenger appears with a fearless laugh.
+SCN801.SDT	0a0e8	2	d546	「そのとおりなんだけど」	"Well, they are students."
+SCN801.SDT	0a17b	0	d547	「自信たっぷりだね、香奈子ちゃん」	"You're full of confidence, Kanako-chan."
+SCN801.SDT	0a1be	0	d548	「ふふ…色や形に一生懸命こだわるなんて、<R児戯|じぎ>もいいところだわ。	"Hehe... Fussing so hard over colors and shapes is nothing but child's play.
+SCN801.SDT	0a223	0	d549	人の心を突き動かすのは…	What moves a person's heart...
+SCN801.SDT	0a25a	0	d550	『真心』だけよ！	is only 'sincerity'!
+SCN801.SDT	0a28b	0	d551	　安っぽい企画物で祐介が喜ぶと思うなんて、お子様ね！」	Thinking Yuusuke would be happy with cheap gimmicks, how childish!"
+SCN801.SDT	0a2de	0	d552	「うっ」	"Ugh."
+SCN801.SDT	0a309	0	d553	「ぐっ…そっ、それはそのとおりかもしれないけど、あたし達だって一生懸命だもん！	"Grr... W-well, that may be true, but we tried our best too!
+SCN801.SDT	0a376	0	d554	　そこまで言うならあんたのその『真心』とやらを、見せてもらおーじゃないの！！」	If you're going to talk like that, then let's see this 'sincerity' of yours!!"
+SCN801.SDT	0a3e5	0	d555	「フフ…いいわよ。	"Heh... Very well.
+SCN801.SDT	0a418	0	d556	　さあ！　祐介！　私の『真心』をお食べ！	Now! Yuusuke! Eat my 'sincerity'!
+SCN801.SDT	0a461	0	d557	　おほほほほほほほほほほほほほほほほ！！」	Ohohohohohohohohohohohohohohoho!!"
+SCN801.SDT	0a461	1	d558	「は、はい…」	"O-okay..."
+SCN801.SDT	0a4a2	0	d559	　すっかり女王様キャラな香奈子ちゃんに気圧されつつそのバスケットを受け取ると中から…あれ？	Overwhelmed by Kanako-chan, who's gone full queen mode, I take the basket, and from inside... huh?
+SCN801.SDT	0a52c	0	d560	　少し大きめだけど、ごくフツーのまあるいおにぎりが姿を現した。	A slightly large but completely ordinary round onigiri appears.
+SCN801.SDT	0a52c	1	d561	　む。	Hm.
+SCN801.SDT	0a52c	2	d562	これは大げさな煽りで美味しく感じさせようとする作戦か。	Is this a strategy to make it taste good through over-the-top hype?
+SCN801.SDT	0a52c	3	d563	それともものすごい調味料でものすごい味付けなのだろうか。	Or is it seasoned with some incredible seasoning for an incredible taste?
+SCN801.SDT	0a52c	4	d564	いや、『真心』というからには直球勝負、食べた瞬間ほっぺが崩れ落ちるような美味しいおにぎりなのだろうか。	No, since she called it 'sincerity,' maybe it's straight to the point, an onigiri so delicious my cheeks will melt the moment I eat it.
+SCN801.SDT	0a52c	5	d565	　僕は充分に覚悟を固め、大きく齧り付いた。	Fully steeling myself, I take a big bite.
+SCN801.SDT	0a681	0	d566	　パク…。	*Munch...*
+SCN801.SDT	0a681	1	d567	　…ふむ。	...Hm.
+SCN801.SDT	0a681	2	d568	　味つけは普通。握り方も普通。なにもかもが普通。	The seasoning is ordinary. The shaping is ordinary. Everything is ordinary.
+SCN801.SDT	0a681	3	d569	　あ、ひょっとすると後の二人が変態おにぎりに出ると踏んで、ごく普通のおにぎりにすれば相対的に得点が上がるという頭脳プレーかも。	Ah, maybe she figured the other two would go for weird onigiri, so making an ordinary one would raise her score by comparison. A clever move.
+SCN801.SDT	0a681	4	d570	　それはそれでありがたい。事実ちょっとほっとした。ではこれには、普通と言うことで５０点を差し上げカチッ。	That's fine by me. In fact, I'm a little relieved. Then for this one, being ordinary, I'll give 50 poin-*clack*.
+SCN801.SDT	0a7c2	0	d571	　カチッ？	Clack?
+SCN801.SDT	0a7c2	1	d572	　寸前で学習機能が働き僕の歯が「それ」を噛み砕くことは無かった。しかしポロリとこぼれ落ちる、その具。	At the last moment my learning ability kicks in and my teeth don't crush "it." But the filling tumbles out.
+SCN801.SDT	0a7c2	2	d573	　コトリ…。	*Clunk...*
+SCN801.SDT	0a8b1	0	d574	「「「ああっ！！！」」」	"Ahh!!!"
+SCN801.SDT	0a8b1	1	d575	　名人の具は…オルゴール。	The master's filling is... a music box.
+SCN801.SDT	0a8b1	2	d576	　そして流れ出す、あのメロディ。	And out flows that melody.
+SCN801.SDT	0a8b1	3	d577	　心に染み渡る…全ての始まりと終わりと告げる、あの懐かしくももの哀しい…	Seeping into the heart... that nostalgic yet sorrowful melody that announces the beginning and end of everything...
+SCN801.SDT	0a8b1	4	d578	　ていうか思いっきり企画物やん。	I mean, that's a total gimmick.
+SCN801.SDT	0a8b1	5	d579	　２点。	2 points.
+SCN801.SDT	0a9fc	0	d580	「どお！？　祐介感動した！？」	"Well?! Are you moved, Yuusuke?!"
+SCN801.SDT	0a9fc	1	d581	「…どお、と言われても…」	"...Even if you ask me 'well'..."
+SCN801.SDT	0aa85	0	d582	「感動したよ！　さすがだよ香奈子ちゃん！！」	"I'm moved! That's Kanako-chan for you!!"
+SCN801.SDT	0ab6a	0	d583	「くっ…こんなのでほろっと来るとか思わないで！」	"Ugh... Don't think I'll get all teary over something like this!"
+SCN801.SDT	0ac1d	0	d584	「香奈子…やり直そうか」	"Kanako... shall we start over?"
+SCN801.SDT	0ac56	0	d585	「絶対イヤ」	"Absolutely not."
+SCN801.SDT	0ac56	1	d586	　…なんか盛り上がってるし。	...They seem to be having fun.
+SCN801.SDT	0acda	0	d587	「…でも負けない！　きっと負けてない！	"...But I won't lose! I'm sure I haven't lost!
+SCN801.SDT	0ad23	0	d588	　でしょ！？　祐くん！！」	Right?! Yuu-kun!!"
+SCN801.SDT	0ad88	0	d589	「そ、そうです！！　私のも、大丈夫、ですよね、祐介さん！」	"Th-that's right!! Mine's fine too, isn't it, Yuusuke-san!"
+SCN801.SDT	0ae0d	0	d590	「ふふん、勝負はもう決まってるわ。ね、祐介」	"Hmph, the contest is already decided. Right, Yuusuke?"
+SCN801.SDT	0ae0d	1	d591	　視線三本瞳六つがこちらを向いた。	Three gazes, six eyes turn toward me.
+SCN801.SDT	0ae0d	2	d592	　どき。	*Ba-dump.*
+SCN801.SDT	0ae70	0	d593	「え、え、え、でも、どれも魅力的だったし…ここは一つ引き分け全員勝者ということで」	"Uh, uh, uh, but they were all so charming... so how about we call it a tie and everyone wins?"
+SCN801.SDT	0af65	0	d594	「祐くん！！」	"Yuu-kun!!"
+SCN801.SDT	0af92	0	d595	「祐介さん！！」	"Yuusuke-san!!"
+SCN801.SDT	0afc1	0	d596	「祐介！！」	"Yuusuke!!"
+SCN801.SDT	0afc1	1	d597	「あう」	"Ugh."
+SCN801.SDT	0b068	0	d598	「逃げることはできないぞミスター長瀬祐介ッ！！	"There's no escape, Mister Yuusuke Nagase!!
+SCN801.SDT	0b0b7	0	d599	　男なら覚悟を決めて、ファイナルジャッジメンツプリーズッ！！」	If you're a man, steel yourself and give us your final judgment, please!!"
+SCN801.SDT	0b0fa	0	d600	　どうあっても決めねばならぬのか…。	So I have to decide no matter what...
+SCN801.SDT	0b0fa	1	d601	　この三種類から一つ選ぶなんて、不可能に近い。	Choosing one of these three is next to impossible.
+SCN801.SDT	0b0fa	2	d602	　どれもマズい。ゼロとゼロを比べてもゼロだ。	They're all terrible. Zero compared with zero is still zero.
+SCN801.SDT	0b0fa	3	d603	　じゃなくてじゃなくて、瑞穂ちゃんのキュートなおにぎりはその丁寧な仕事ぶりに愛が感じられる。	No, no, that's not it. In Mizuho-chan's cute onigiri, I can feel love in her careful work.
+SCN801.SDT	0b0fa	4	d604	沙織ちゃんのあのサイズ、あれを熱いご飯で握る、っていうのは簡単なことじゃない。	As for Saori-chan's, squeezing something that size out of hot rice is no easy feat.
+SCN801.SDT	0b0fa	5	d605	それこそ愛だ。	That's love, if anything is.
+SCN801.SDT	0b0fa	6	d606	香奈子ちゃんのアイデアにしたって、なんとかしようと知恵を振り絞ってくれたがゆえの結果だし、それを愛と言わずしてなんと言おう。	And even Kanako-chan's idea came from racking her brain to find a way, so what else would you call that but love?
+SCN801.SDT	0b307	0	d607	「さあさあさあ！！　結論は！！	"Come on, come on, come on!! The verdict!!
+SCN801.SDT	0b348	0	d608	　長瀬祐介のハートを射止めたのは、誰ッ！！」	Who has captured Yuusuke Nagase's heart?!"
+SCN801.SDT	0b3a5	0	d609	　ええいままよ。	Oh, whatever happens, happens.
+SCN801.SDT	0b3a5	1	d610	　僕は右人差し指を天高く突き上げて、目をつぶった。	I thrust my right index finger high into the air and close my eyes.
+SCN801.SDT	0b3a5	2	d611	　これを下ろしてから目を開けて、指の差している人を優勝にしよう。	When I bring it down and open my eyes, whoever it's pointing at will be the winner.
+SCN801.SDT	0b3a5	3	d612	　いーかげんだが、決められないものはしょうがない。	It's sloppy, but if I can't decide, I can't decide.
+SCN801.SDT	0b3a5	4	d613	　三人の射るような熱い想いを感じる。	I can feel the three girls' piercing, burning feelings.
+SCN801.SDT	0b3a5	5	d614	　チリチリチリチリチリチリチリチリチリチリ…。	*Bzzzzzzzzzz...*
+SCN801.SDT	0b3a5	6	d615	　ああ、電波まで感じるよ…。	Ah, I can even feel signals...
+SCN801.SDT	0b56d	0	d616	「優勝は…」	"The winner is..."
+SCN801.SDT	0b5a4	0	d617	「「「ごくっ」」」	"*Gulp*"
+SCN801.SDT	0b5db	0	d618	「誰ッ！？」	"Who?!"
+SCN801.SDT	0b5ec	0	d619	　チリチリチリチリチリチリチリチリチリチリ…。	*Bzzzzzzzzzz...*
+SCN801.SDT	0b5ec	1	d620	　静寂の間。	A moment of silence.
+SCN801.SDT	0b5ec	2	d621	　僕は力一杯、その指を下ろして、	With all my strength, I bring my finger down,
+SCN801.SDT	0b5ec	3	d622	　目を開けて、	open my eyes,
+SCN801.SDT	0b5ec	4	d623	　その目に映る人物の名を、	and shout the name
+SCN801.SDT	0b5ec	5	d624	　叫んだ。	of the person I see.
+SCN801.SDT	0b6d7	0	d625	「月島瑠璃子さんッ！！」	"Ruriko Tsukishima-san!!"
+SCN801.SDT	0b730	1	d626	　…はい！？	...Huh?!
+SCN801.SDT	0b730	2	d627	　は、はい！？	H-huh?!
+SCN801.SDT	0b7b3	0	d628	「…ぶい」	"...Peace."
+SCN801.SDT	0b7b3	1	d629	　そこにはちょっと舌なんか出して勝利のサインを出す瑠璃子さん。今日は風邪をひいてお休みのはずの瑠璃子さん。	There's Ruriko-san, sticking out her tongue a little and flashing a victory sign. Ruriko-san, who's supposed to be off sick with a cold today.
+SCN801.SDT	0b832	0	d630	「てどうしてここに瑠璃子さんが！？」	"Wait, why is Ruriko-san here?!"
+SCN801.SDT	0b8a3	0	d631	「…みんな楽しそうだから」	"...Everyone looked like they were having fun."
+SCN801.SDT	0b96f	0	d632	「あ」	"Ah."
+SCN801.SDT	0b994	0	d633	「え、えと」	"Uh, um."
+SCN801.SDT	0b9c7	0	d634	「あー」	"Ahh."
+SCN801.SDT	0ba62	0	d635	「ち、違うんだ瑠璃子、これは長瀬君を血みどろになって奪い合うという世にもおぞましいアマゾネス・ショーであってこんなものにお前を参加させるわけには」	"Y-you've got it wrong, Ruriko, this is the most hideous Amazoness show in the world, where they fight tooth and nail over Nagase, I can't let you take part in something like this-"
+SCN801.SDT	0bb67	0	d636	「誰がアマゾネスですか！」	"Who are you calling Amazonesses?!"
+SCN801.SDT	0bbce	0	d637	「沙織」	"Saori."
+SCN801.SDT	0bc21	0	d638	「香奈子だってすぐ狂気と凶器振り回すじゃん！」	"Kanako, you're always brandishing madness and weapons too!"
+SCN801.SDT	0bcd2	0	d639	「上手い！　さすが当学園のキューティペア！」	"Well said! As expected of our academy's Cutie Pair!"
+SCN801.SDT	0bdb2	0	d640	「「♪きゅーてぃきゅーてぃーきゅーてぃぺあー」」	"♪Cutie, cutie, cutie pair♪"
+SCN801.SDT	0be69	0	d641	「…のけもの」	"...Left out."
+SCN801.SDT	0bf09	0	d642	「あ」	"Ah."
+SCN801.SDT	0bf2e	0	d643	「う」	"Ugh."
+SCN801.SDT	0bf2e	1	d644	　新城・太田コンビという普段あり得ない豪快なパス交換も、瑠璃子さんの冷静な頭脳の前になすすべはない。	Even the Shinjo-Ohta combo's spectacular, normally unthinkable passing play is helpless before Ruriko-san's cool intellect.
+SCN801.SDT	0c01b	0	d645	「…それからイジワル企画のお兄ちゃん」	"...And my brother, who planned this mean prank."
+SCN801.SDT	0c08e	0	d646	「ちちち違うんだるるる瑠璃子」	"I-I-I-It's not what you think, R-R-R-Ruriko."
+SCN801.SDT	0c0f7	0	d647	「お兄ちゃん…ひどいよ？」	"Brother... that was mean, you know?"
+SCN801.SDT	0c15c	0	d648	「うぉおおおおおおおおおおおそんな目でみないでおくれ瑠璃子ぉおおおおおお」	"Uwoooooooooooooo, don't look at me with those eyes, Rurikoooooooo!"
+SCN801.SDT	0c15c	1	d649	　駄目だ。会長は瑠璃子さんに果てしなく弱い。	It's hopeless. The president is endlessly weak against Ruriko-san.
+SCN801.SDT	0c15c	2	d650	　指先一つでダウンだ。	One flick of her finger and he's down.
+SCN801.SDT	0c237	0	d651	「でも一番ひどいのは…長瀬ちゃん」	"But the meanest one of all is... Nagase-chan."
+SCN801.SDT	0c237	1	d652	「ええっ！？　ぼ、僕！？　だっ、だって僕は賞品になってただけで、どっちかっていうと被害者…」	"Huh?! M-me?! B-but I was just the prize, if anything I'm the victim..."
+SCN801.SDT	0c2dc	0	d653	「だって…原因は長瀬ちゃんだもの」	"But... it's all because of you, Nagase-chan."
+SCN801.SDT	0c2dc	1	d654	「がっ」	"Gah."
+SCN801.SDT	0c2dc	2	d655	　それはそうだ、それはそうなんだけど…。	That's true, that's true, but...
+SCN801.SDT	0c413	0	d656	「「「「そーーーだ！！　長瀬ちゃんが悪い！！！」」」」	"THAAAT'S RIGHT!! IT'S NAGASE-CHAN'S FAULT!!!"
+SCN801.SDT	0c413	1	d657	「やかましい！！」	"Shut up!!"
+SCN801.SDT	0c4f4	1	d658	　と、冗談めかしていた瑠璃子さんの表情が歪んだ。	Then Ruriko-san's face, which had been half joking, twists.
+SCN801.SDT	0c4f4	2	d659	　…まずい。	...Uh-oh.
+SCN801.SDT	0c4f4	3	d660	　確かに悪いのは…僕だ。	It's true that the one to blame is... me.
+SCN801.SDT	0c55f	0	d661	「あっ、ちょっ、あの、ごめ、瑠璃子さん、	"Ah, wait, um, sorr, Ruriko-san,
+SCN801.SDT	0c55f	1	d662	　あの、うん！！　僕が、僕が悪かった！！」	um, yeah!! It was me, it was my fault!!"
+SCN801.SDT	0c5d8	0	d663	「…長瀬ちゃん…」	"...Nagase-chan..."
+SCN801.SDT	0c5d8	1	d664	　なにか言おうとすればするほど、瑠璃子さんの表情は崩れていく。	The more I try to say something, the more Ruriko-san's face crumbles.
+SCN801.SDT	0c5d8	2	d665	瞳の水分がどんどんどんどん増えていく。	Her eyes grow wetter and wetter.
+SCN801.SDT	0c659	0	d666	「ごめん！　本当にごめん瑠璃子さん！！」	"I'm sorry! I'm really sorry, Ruriko-san!!"
+SCN801.SDT	0c6ab	0	d667	「長瀬ちゃんの…。　長瀬ちゃんの…」	"Nagase-chan... Nagase-chan, you..."
+SCN801.SDT	0c6ab	1	d668	　どんな侮蔑の言葉も、どんな罵倒の言葉も、甘んじて受けよう。	Whatever words of contempt, whatever insults, I'll accept them meekly.
+SCN801.SDT	0c6ab	2	d669	覚悟を込めて思い切り下げた頭の上に、瑠璃子さんの想いが飛んでくる。	Onto my head, bowed as low as I can with full resolve, Ruriko-san's feelings come flying.
+SCN801.SDT	0c7a0	0	d670	「おっぺけぺーーーーーーーーーーーーー！！」	"OPPEKEPEEEEEEEEEEEEEEE!!"
+SCN801.SDT	0c7a0	2	d671	　…お…おっぺけ…。	...O... oppeke...
+SCN801.SDT	0c806	0	d672	　だっ。	*Dash.*
+SCN801.SDT	0c806	1	d673	　しかし言葉の謎を解いている暇は今はない。	But there's no time to puzzle over that word right now.
+SCN801.SDT	0c806	2	d674	　瑠璃子さんが１００ｍ４５秒ぐらいの猛ダッシュで去っていく。	Ruriko-san runs off at a furious sprint, about 45 seconds per 100 meters.
+SCN801.SDT	0c883	0	d675	「る、瑠璃子さんっ！！」	"R-Ruriko-san!!"
+SCN801.SDT	0c8e8	0	d676	「待て、長瀬君！！」	"Halt, Nagase!!"
+SCN801.SDT	0c8e8	1	d677	　駆け出そうとする目の前、ゆらり。	Right as I'm about to run after her, something sways before me.
+SCN801.SDT	0c8e8	2	d678	　立ちはだかる黒い影。	A dark figure blocks my way.
+SCN801.SDT	0c8e8	3	d679	　あれは…あれは。	That's... that's...
+SCN801.SDT	0c8e8	4	d680	　三度の飯より妹が好き、血の繋がった妹など妹ではないと吼える真の妹好き、できうることならば１２人瑠璃子さんが欲しいほどの本物の妹好き、そう彼こそ、シスターファンタジスタ・月島拓也。	He loves his little sister more than three meals a day, a true sister lover who roars that a blood-related sister is no sister at all, a genuine sister lover who'd want twelve Ruriko-sans if he could. Yes, he is none other than the Sister Fantasista, Takuya Tsukishima.
+SCN801.SDT	0ca27	0	d681	「ここは通さん！　どうしても通りたければ…　私を倒してゆくがいいッ！！」	"You shall not pass! If you insist on passing... you'll have to defeat me first!!"
+SCN801.SDT	0ca27	1	d682	　やはり、やはり貴方は倒さねばならぬのか。	So, so I must defeat you after all.
+SCN801.SDT	0ca27	2	d683	　しかし…しかし僕は、僕はやる！！	But... but I, I'll do it!!
+SCN801.SDT	0ca27	3	d684	　チリチリチリチリチリチリチリチリチリチリ…。	*Bzzzzzzzzzz...*
+SCN801.SDT	0cb1a	0	d685	「瑠璃子は…瑠璃子は渡さああああ」	"I won't... I won't hand Ruriko ov-"
+SCN801.SDT	0cb68	0	d686	　ゴン…ッ。	*BONK...*
+SCN801.SDT	0cb90	0	d687	　ふー…	*Phew...*
+SCN801.SDT	0cbc8	0	d688	　ばたん。	*Thud.*
+SCN801.SDT	0cbc8	1	d689	　唐突に絶える雄叫び、鈍器で何かを殴る音。	The war cry is cut short, with the sound of something being struck with a blunt object.
+SCN801.SDT	0cbc8	2	d690	　そのままゆっくりと血の海に沈む、会長。	The president slowly sinks into a sea of blood.
+SCN801.SDT	0cbc8	3	d691	　…あ、あれ？	...Huh, what?
+SCN801.SDT	0cc85	0	d692	「ったく、たまには急ぎなさいよ。ここはいつもみたいにもたもたしていいとこじゃないわよ」	"Geez, hurry up for once. This isn't the place to dawdle like you always do."
+SCN801.SDT	0cc85	1	d693	　ガラリと消火器を投げ出す太田さんがそこにいた。	There stands Ohta-san, tossing aside a fire extinguisher with a clatter.
+SCN801.SDT	0cd5c	0	d694	「そそ。早く追いかけなきゃ。あたしの大好きな祐くんは、るりるり泣かせて平気な顔してる男じゃないぞ！！」	"Right, right. You gotta chase her, quick. The Yuu-kun I love isn't the kind of guy who makes Ruriruri cry and acts like it's nothing!!"
+SCN801.SDT	0cd5c	1	d695	　沙織ちゃんがにっこり笑う。	Saori-chan grins.
+SCN801.SDT	0ce2d	0	d696	「そうですね。瑠璃子さん抜きじゃ、フェアじゃないですし」	"That's right. It wouldn't be fair without Ruriko-san, either."
+SCN801.SDT	0ce2d	1	d697	　瑞穂ちゃんも微笑んでくれる。	Mizuho-chan smiles at me too.
+SCN801.SDT	0ce8c	0	d698	　こんないい加減な僕なのに、彼女達は笑ってくれる。	As sloppy as I am, they still smile for me.
+SCN801.SDT	0ce8c	1	d699	　そんな幸せを噛みしめながら、僕は駆け出した。	Savoring that happiness, I break into a run.
+SCN801.SDT	0ce8c	2	d700	「行ってくるよ！！」	"I'm off!!"
+SCN801.SDT	0cf2b	0	d701	「頑張れ～！」	"Go for it!"
+SCN801.SDT	0cf58	0	d702	「頑張ってください！」	"Good luck!"
+SCN801.SDT	0cf8d	0	d703	「…ふふ」	"...Heh."
+SCN801.SDT	0cf8d	1	d704	　暖かい応援を背に受けながら。	With their warm cheers at my back.
+SCN801.SDT	0cfee	0	d705	　　　　　　　　　　―　瑠璃子　―　　　　　　　　　　　　　	\n\n\n\n\n　　　　　　　　　　-- Ruriko --
+SCN801.SDT	0d084	0	d706	「…瑠璃子さん」	"...Ruriko-san."
+SCN801.SDT	0d084	1	d707	　想い出の屋上に、彼女は一人佇んでいた。	She's standing alone on the rooftop full of memories.
+SCN801.SDT	0d084	2	d708	　その背に、声を掛ける。	I call out to her back.
+SCN801.SDT	0d084	3	d709	「…あの…ご、ごめん」	"...Um... I-I'm sorry."
+SCN801.SDT	0d084	4	d710	　ふい、と身体を僕と正反対へ向ける。そんな仕草も、こんな時に不謹慎だけど、すごく可愛いと思った。	She turns her body away from me with a huff. Even that gesture, inappropriate as it is to think so now, strikes me as really cute.
+SCN801.SDT	0d17d	0	d711	「長瀬ちゃん…きらい」	"Nagase-chan... I hate you."
+SCN801.SDT	0d17d	1	d712	　そんな言葉をくれるのは…ほんとに怒ってない、証拠。	Saying something like that is... proof she isn't really angry.
+SCN801.SDT	0d17d	2	d713	　だから僕は、意を決した。	So I make up my mind.
+SCN801.SDT	0d1ee	0	d714	「でも…瑠璃子さんの仕業、でしょ？」	"But... this was your doing, wasn't it, Ruriko-san?"
+SCN801.SDT	0d1ee	1	d715	　ぴくっ。	*Twitch.*
+SCN801.SDT	0d1ee	2	d716	　肩が跳ねた。	Her shoulders jump.
+SCN801.SDT	0d1ee	3	d717	　やっぱり、だった。	I knew it.
+SCN801.SDT	0d27f	0	d718	　振り返る。	She turns around.
+SCN801.SDT	0d27f	1	d719	　複雑なその表情、その瞳、その唇。	That complicated expression, those eyes, those lips.
+SCN801.SDT	0d27f	2	d720	　だけどやっぱり、瑠璃子さんは、すごくすごく、綺麗。	But still, Ruriko-san is so, so beautiful.
+SCN801.SDT	0d306	0	d721	「…う…」	"...Mm..."
+SCN801.SDT	0d306	1	d722	「上手くスケジュールずらして、三人が鉢合わせするようにして…だよね？」	"You cleverly shifted everyone's schedules so the three of them would run into each other... right?"
+SCN801.SDT	0d37d	0	d723	「……う…ん…」	"......Ye...s..."
+SCN801.SDT	0d37d	1	d724	　<R真実|ほんと>を言いたいけど言えない、嘘をつきたいけどつけない、そんな困った表情も、素敵だった。	That troubled look, wanting to tell the truth but unable to, wanting to lie but unable to, is lovely too.
+SCN801.SDT	0d3fc	0	d725	「会長さんも？」	"Your brother too?"
+SCN801.SDT	0d42f	0	d726	「お兄ちゃんは…ああいう人なの」	"My brother is... just that kind of person."
+SCN801.SDT	0d42f	1	d727	「そか。はは…。	"I see. Haha...
+SCN801.SDT	0d42f	2	d728	　…騒動が起きて困ってるところへ、瑠璃子さんが助けに入るつもり…だったけど、騒動が変な方へいっちゃったんだね」	...You were going to step in and save me when I got into trouble from all the commotion... but the commotion went off in a weird direction, huh?"
+SCN801.SDT	0d4f6	0	d729	「う…ん…どうしてわかるの？」	"Ye...s... How did you know?"
+SCN801.SDT	0d4f6	1	d730	「瑠璃子さんの考えてることだもの」	"Because it's what you'd think of, Ruriko-san."
+SCN801.SDT	0d4f6	2	d731	　微笑んでみた。上手くできるかわからなかったけど、瑠璃子さんの気持ちを少しでも和らげることができるなら。	I try smiling. I don't know if I manage it, but if it eases Ruriko-san's feelings even a little.
+SCN801.SDT	0d5ed	0	d732	「うん…ごめん…なさい」	"Yes... I'm... sorry."
+SCN801.SDT	0d5ed	1	d733	「謝るのは僕の方だよ。	"I'm the one who should apologize.
+SCN801.SDT	0d5ed	2	d734	　ごめん、瑠璃子さん。	I'm sorry, Ruriko-san.
+SCN801.SDT	0d5ed	3	d735	　でもあんなことしなくても…あんなことしなくても、僕は、僕は瑠璃子さんが…。	But even without doing all that... even without doing all that, I, I care about you, Ruriko-san...
+SCN801.SDT	0d5ed	4	d736	　瑠璃子さんがとってもとっても大切なのに…」	You're so, so precious to me..."
+SCN801.SDT	0d6dc	0	d737	「だって」	"But..."
+SCN801.SDT	0d6eb	0	d738	　その深い瑠璃色の瞳に、強い光が宿った。	A strong light settles in her deep lapis-blue eyes.
+SCN801.SDT	0d6eb	1	d739	　この瞳をこんなに間近で見ることができるなんて、	To be able to see these eyes this close,
+SCN801.SDT	0d6eb	2	d740	　この瞳に映る自分を見ることができるなんて、	to be able to see myself reflected in them,
+SCN801.SDT	0d6eb	3	d741	　僕はなんて幸せなんだろう。	how happy I am.
+SCN801.SDT	0d6eb	4	d742	　でも、もっともっとたくさんの、幸せが来る。	But much, much more happiness is still to come.
+SCN801.SDT	0d7e6	0	d743	「だって…。	"But...
+SCN801.SDT	0d815	0	d744	　だって、長瀬ちゃんを独り占めしたいもの」	But I want you all to myself, Nagase-chan."
+SCN801.SDT	0d815	1	d745	「る…りこさん…」	"Ru... riko-san..."
+SCN801.SDT	0d85a	0	d746	　かわいい。	She's cute.
+SCN801.SDT	0d85a	1	d747	　どうしようもなく、かわいい。	Hopelessly cute.
+SCN801.SDT	0d85a	2	d748	　僕は今まで瑠璃子さんに母のような、女神のような、天使のようなイメージを抱いていた。でも今目の前にいる瑠璃子さんは…ただ一人の、恋する可憐な少女。	Until now, I've pictured Ruriko-san as something like a mother, a goddess, an angel. But the Ruriko-san in front of me now is... just a lovely girl in love.
+SCN801.SDT	0d85a	3	d749	　この、この心の中の宝石を、この純粋な想いを伝えるには…このピュアなハートを、真っ白な優しい心を伝えるには…。	To convey this, this jewel in my heart, these pure feelings... to convey this pure heart, this pure white, gentle heart...
+SCN801.SDT	0d997	0	d750	「えっちしよっか！！」	"Let's do it!!"
+SCN801.SDT	0d9fa	0	d751	「うん！！」	"Yeah!!"
+SCN801.SDT	0da0b	0	d752	　ああ…。	Ah...
+SCN801.SDT	0da0b	1	d753	　アホな僕ら…。	We're such idiots...
+SCN801.SDT	0da0b	2	d754	　といいつつ目を配ると瑠璃子さん完全ＯＫでその瑠璃色の瞳には静かにしかし確かに萌えるエロ魂が芽生えてそれならばいつもみたいに上着ズリ上げ下着ズリ上げ舐めつき吸いつきから始めるべきでしょうかいやいやここはもうおたがいかなり盛り上がっているんだからいきなりスカートおパンツずらしてずらしてすぽーんすぱーんと	And yet when I look, Ruriko-san is totally okay with it, and in her lapis-blue eyes a quietly but surely burning erotic spirit has awakened, so in that case should I start the usual way, top pushed up, underwear pushed up, licking, sucking, no no, we're both pretty worked up already so let's go straight to skirt and panties pulled aside, aside, and whoosh, whack-
+SCN801.SDT	0dc29	0	d755	「「「なにをするかーーーーーーーー！！！！」」」	"WHAT DO YOU THINK YOU'RE DOIIIIIIING?!!!!"
+SCN801.SDT	0dcaa	0	d756	「るりこぉおおおおおるぅううりこおおおおお！！！」	"RURIKOOOOOOO RUUUURIKOOOOOO!!!"
+SCN801.SDT	0dcf6	0	d757	　ああいいところなのに邪魔が、邪魔がー。	Ah, just when it was getting good, they're interrupting, interrupting...
+SCN801.SDT	0dd23	0	d758	「頑張れって言ったじゃん！」	"You said to go for it!"
+SCN801.SDT	0dd62	0	d759	「そこまでしろとは言っとらんわーっ！」	"I didn't say go THAT far!"
+SCN801.SDT	0dda9	0	d760	「なに、結局は瑠璃子さんなの！？　とどのつまりは瑠璃子さんなの！？！？」	"What, so it's Ruriko-san in the end?! When all's said and done, it's Ruriko-san?!?!"
+SCN801.SDT	0dda9	1	d761	「ま、とりあえず今のところそういう方向性で」	"Well, that's the direction for now, anyway."
+SCN801.SDT	0de42	0	d762	「とりあえずってなにー！」	"What do you mean, for now?!"
+SCN801.SDT	0dea7	0	d763	「るりこぉおおおおおるぅううりこおおおおお！！！」	"RURIKOOOOOOO RUUUURIKOOOOOO!!!"
+SCN801.SDT	0df07	0	d764	「愛だなんて！！　不潔です！！　不純です！！」	"Love?! That's filthy!! That's impure!!"
+SCN801.SDT	0df58	0	d765	「さっきまでのあたし達がバカみたいじゃん！！」	"Now we look like idiots for what we were doing!!"
+SCN801.SDT	0df58	1	d766	「じゃもうみんなバカってことで！」	"Then let's just say everyone's an idiot!"
+SCN801.SDT	0dff7	0	d767	「それもそっか！」	"I guess that works!"
+SCN801.SDT	0e02a	0	d768	「沙織、口車に乗せられちゃダメ！　かくなる上は実力行使！　カモン・マイ・スカーレットディスティニー！」	"Saori, don't let him sweet-talk you! There's nothing for it but force! Come on, my Scarlet Destiny!"
+SCN801.SDT	0e0db	0	d769	「でた香奈子ちゃん十八番！　伝統芸能消火器の舞い～」	"Here it is, Kanako-chan's specialty! The traditional art of the Fire Extinguisher Dance!"
+SCN801.SDT	0e0db	1	d770	「ええ～、勘弁してくださいよ～」	"Ehh, give me a break!"
+SCN801.SDT	0e17e	0	d771	「るりこぉおおおおおるぅううりこおおおおお！！！」	"RURIKOOOOOOO RUUUURIKOOOOOO!!!"
+SCN801.SDT	0e21e	0	d772	「じゃあたしも必殺技行くよっ！	"Then I'll use my special move too!
+SCN801.SDT	0e25f	0	d773	　香奈子！　ツープラトン、アーユーレディ！？」	Kanako! Two-platoon, are you ready?!"
+SCN801.SDT	0e2b6	0	d774	「よくわかんないけどバッチコーイ！」	"No idea what that is, but bring it on!"
+SCN801.SDT	0e2ff	0	d775	「みずぴー、照準お願い！！」	"Mizupii, take aim, please!!"
+SCN801.SDT	0e366	0	d776	「よくわかりませんけどハイッ！　ターゲットスコープオープン、電影クロスゲージメイドロボ１２！」	"No idea what that is either, but yes! Target scope open, electronic cross gauge, Maid Robot 12!"
+SCN801.SDT	0e366	1	d777	「うわ何もかもがみな懐かし～」	"Whoa, all of this is so nostalgic!"
+SCN801.SDT	0e40b	0	d778	「敵正面１２時方向距離２．６、ターゲットロックオン！！	"Enemy dead ahead, twelve o'clock, distance 2.6, target locked on!!
+SCN801.SDT	0e462	0	d779	　<R撃てーーーーーーーーっ|シューーーーーーーートッ>！！！」	FIIIIIIIIIIIIRE!!!"
+SCN801.SDT	0e782	0	d780	「「カラミティ・ストラーーーーーイク！！」」	"CALAMITY STRIIIIIIIKE!!"
+SCN801.SDT	0e8b1	0	d781	「るぅり」	"Ruuri-"
+SCN801.SDT	0e8f4	0	d782	　ゴン…ッ。	*BONK...*
+SCN801.SDT	0e9ba	0	d783	「「「あっ…」」」	"Ah..."
+SCN801.SDT	0e9ba	1	d784	「また」	"Not again."
+SCN801.SDT	0ea1a	0	d785	　天空高くクルクル舞い上がる消火器を、沙織ちゃんがバカ力でスパイクする荒技が、会長の後頭部に炸裂した。	The extinguisher spins high into the sky, Saori-chan spikes it with her monstrous strength, and the brutal move explodes against the back of the president's head.
+SCN801.SDT	0eaab	0	d786	「グアッ！」	"GWAH!"
+SCN801.SDT	0eaab	1	d787	　しかしもちろん、このミスター・シスターは歩く人外魔境であるから、こんな程度ではくたばりはしない。	But of course, this Mister Sister is a walking supernatural wasteland, so something like this won't finish him off.
+SCN801.SDT	0eaab	2	d788	　ゆらり、と起きあがると、	He sways back to his feet and...
+SCN801.SDT	0eb8a	0	d789	「るぅり…	"Ruuri...
+SCN801.SDT	0ebd8	0	d790	がああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああ！！！」	GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!!!"
+SCN801.SDT	0ecce	0	d791	「「「あああ～～～逃っげろ～～～～～～～～～！！」」」	"AAAH- RUN FOR IIIIIIIIIT!!!!!"
+SCN801.SDT	0ed4d	1	d792	　危機は去った。	The crisis has passed.
+SCN801.SDT	0ed4d	2	d793	　ていうかあれは三人なりに気を遣ってくれたのかな？	Or rather, was that the three of them being considerate in their own way?
+SCN801.SDT	0ed4d	3	d794	　…んなこたないか。	...Nah, couldn't be.
+SCN801.SDT	0ed4d	4	d795	　今から明日の放課後が恐ろしいよ。	I'm already dreading tomorrow after school.
+SCN801.SDT	0ee39	0	d796	「…長瀬ちゃん」	"...Nagase-chan."
+SCN801.SDT	0ee39	1	d797	「瑠璃子さん」	"Ruriko-san."
+SCN801.SDT	0ee62	0	d798	　でも、どんな困難にも、今なら立ち向かっていけるような気がする。	But right now, I feel like I could face any hardship.
+SCN801.SDT	0ee62	1	d799	　うん、なるようになるさ。	Yeah, whatever happens, happens.
+SCN801.SDT	0ee62	2	d800	　世界のあらゆることに悩んでいた日々を振り返って、	Looking back on the days when I agonized over everything in the world,
+SCN801.SDT	0ee62	3	d801	笑う。	I laugh.
+SCN801.SDT	0ee62	4	d802	　その力をくれたのは…この人。	The one who gave me that strength is... her.
+SCN801.SDT	0ee62	5	d803	　それはたった一つの、でもとても大切な、一番大切な	It's a single, but very precious, the most precious
+SCN801.SDT	0ee62	6	d804	贈り物。	gift.
+SCN801.SDT	0ee62	7	d805	　だから僕は、彼女を抱きしめて離さない。	That's why I hold her tight and won't let go.
+SCN801.SDT	0ee62	8	d806	　彼女も同じにしてくれる。	And she does the same.
+SCN801.SDT	0efda	0	d807	　どんな困難も障害も、僕達二人には届かない。	No hardship or obstacle can reach the two of us.
+SCN801.SDT	0efda	1	d808	　届く物はただ一つ。	Only one thing can reach us.
+SCN801.SDT	0f03d	0	d809	「長瀬ちゃん…　愛、届いた？」	"Nagase-chan... did my love reach you?"
+SCN801.SDT	0f064	0	d810	届いた。	It reached me.
+SCN801.SDT	0f07e	0	d811	届いた。	It reached me.
+SCN801.SDT	0f098	0	d812	届いた。	It reached me.

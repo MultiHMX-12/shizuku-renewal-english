@@ -1,0 +1,4 @@
+# file	op	part	id	JP	EN    (rnscript.py: Renewal text that differs from the W95; replaces the matched English of that part)
+SCN195.SDT	00da5	0	d1	イェーイ、あたし沙織！	
+SCN195.SDT	00de0	0	d2	このゲームは、新しいエンディングを見るたびに選択肢が増えている場合があるから、	
+SCN195.SDT	00e51	0	d3	途中のセーブデータからやり直すだけじゃなくて、たまには「はじめから」を選んでみてね！	
