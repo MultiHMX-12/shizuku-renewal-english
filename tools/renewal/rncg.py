@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """rncg.py - the PC-98 CGs for the Renewal (patches/rn.c, Options > CGs > PC-98).
 
-Source: the PC-98 version's VIS/HVS LFGs (SIZUKU\\VIS and SIZUKU\\HVS of the English patch's
-image, src_from_hdi). Each one keeps its pixels' shape: 640x400 scaled evenly
+Source: the PC-98 version's VIS/HVS LFGs (SIZUKU\\VIS and SIZUKU\\HVS of a PC-98 image,
+Japanese or English: paths.ini pc98_hdi, src_from_hdi). Each one keeps its pixels' shape: 640x400 scaled evenly
 to 800x500 (x5 then 4x4 blocks averaged, so the dithering keeps its look) with black bars
 above and below, and is written as a BJR (tools/renewal/bjr.py scrambling, the name as key) under every
 Renewal name of that CG in renewal/cg_map.tsv: the CG and its BJR variants (the Renewal's
@@ -34,7 +34,7 @@ SPRITE_MAP = os.path.join(DATA, 'sprite_map.tsv')
 
 
 def src_from_hdi(img, dest):
-    """the PC-98 LFGs this needs, from the English patch's image (VIS, HVS -> DEST,
+    """the PC-98 LFGs this needs, from a PC-98 image (Japanese or English) (VIS, HVS -> DEST,
     BCK -> DEST/bck, CHR -> DEST/chr)"""
     import hdi
     h = hdi.Hdi(img)
@@ -97,7 +97,9 @@ def transparent(b):
 
 def build(outdir, force=False):
     if not os.path.isdir(SRC):
-        src_from_hdi(config.get('eng_hdi'), SRC)
+        if not (config.pc98_hdi() and os.path.exists(config.pc98_hdi())):
+            return 'no PC-98 image (paths.ini pc98_hdi): no PC-98 CGs'
+        src_from_hdi(config.pc98_hdi(), SRC)
     d, ents = kcap.read(os.path.join(GAME, 'grp.pak'))
     E = {e[0].lower(): e for e in ents}
     out = os.path.join(outdir, 'pc98cg'); os.makedirs(out, exist_ok=True)

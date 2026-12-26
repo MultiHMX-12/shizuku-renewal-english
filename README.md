@@ -15,6 +15,8 @@ binutils, vgm2wav (libvgm), NSIS and mingw-w64; the fonts in `renewal/fonts/` (M
 1. `cp paths.example.ini paths.ini` and fill it in.
 2. `python3 tools/szmap.py` (the W95 map), `python3 tools/renewal/rnexetext.py` (EXE strings);
    the menu, title, credits and Renewal-only lines go in `map/renewal_*.tsv` (see `examples/map/`).
+   To translate from scratch, from a Japanese copy only, or the Renewal without the Windows 95
+   game, see `tools/GUIDE.md`.
 3. `python3 tools/renewal/rnbuild.py` builds into `renewal/build/`.
 4. `installer/make.sh` makes `build/release/Shizuku_Renewal_EN.exe`.
 

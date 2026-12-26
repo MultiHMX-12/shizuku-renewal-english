@@ -11,7 +11,7 @@ The Renewal BGM numbers are the W95 BGM numbers (the scripts play the same numbe
 lines); the W95 plays CD track table[n] + 2 (SIZUKU.EXE 0x413B28) and tools/szmusic.py MAP
 pairs each CD track with its PC-98 piece.
   bgm95.PAK  BGM_nnn.OGG = the CD track, looped whole as the W95 does
-  bgm98.PAK  the PC-98 FM piece (SZ_FMnn from the English patch's HDI, tools/pmd98.py): BGM_nnn_A.OGG up to the VGM loop point,
+  bgm98.PAK  the PC-98 FM piece (SZ_FMnn from a PC-98 image, Japanese or English, tools/pmd98.py): BGM_nnn_A.OGG up to the VGM loop point,
              BGM_nnn_B.OGG the loop; a piece without a loop, or looping from its start, is
              one BGM_nnn.OGG
 Numbers without a W95 piece (23-26, Renewal-only music) keep the Renewal files.
@@ -91,10 +91,12 @@ def pc98_files(n, cd, tmp, hdi):
 
 
 def build(outdir, force=False, kinds=('95', '98'), cd_dir=None, hdi=None, game=None, log=print):
-    """bgm95.PAK from the W95 CD rip (cd_dir: NN.flac, tools/szcd.py), bgm98.PAK from the
-    English patch's image (pieces it lacks: the CD track, else the Renewal's own)"""
+    """bgm95.PAK from the W95 CD rip (cd_dir: NN.flac, tools/szcd.py), bgm98.PAK from a
+    PC-98 image, Japanese or English (pieces it lacks: the CD track, else the Renewal's own)"""
     game = game or GAME
-    hdi = hdi or config.get('eng_hdi')
+    hdi = hdi or config.pc98_hdi()
+    if not (hdi and os.path.exists(hdi)):        # no PC-98 image: no bgm98.PAK
+        kinds = [k for k in kinds if k != '98']
     if cd_dir is None:
         cd_dir = config.get('w95_cd_rip') or os.path.join(ROOT, 'W95', 'build', 'CD')
     if '95' in kinds and not os.path.isdir(cd_dir):

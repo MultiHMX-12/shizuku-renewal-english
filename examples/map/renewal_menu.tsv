@@ -5,3 +5,95 @@ menu	2	テキストオフ
 menu	3	オプション	
 menu	4	戻る	
 heading	0	データセーブ	
+heading	1	データロード	
+heading	2	オプション	
+options	0	ウィンドウ	
+options	1	サイドバー	
+options	2	エフェクト速度	
+options	3	BGM音量	
+options	4	SE音量	
+options	5	VOICE音量	
+options	6	VOICE ON/OFF	
+options	7	テキスト表示	
+options	8	テキストスキップ	
+save	0	データを上書きセーブします。	
+save	1	よろしいですか？	
+load	0	このデータをロードします。	
+load	1	よろしいですか？	
+yesno	0	はい	
+yesno	1	いいえ	
+buttons	0	フルスクリーン	
+buttons	1	ウィンドウ	
+buttons	2	オン	
+buttons	3	半透明	
+buttons	4	オフ	
+buttons	5	瞬間	
+buttons	6	高速	
+buttons	7	普通	
+buttons	8	なめらか	
+buttons	9	オフ	
+buttons	10	オフ	
+buttons	11	オフ	
+buttons	12	瑠璃子	
+buttons	13	沙織	
+buttons	14	瑞穂	
+buttons	15	香奈子	
+buttons	16	拓也	
+buttons	17	源一郎	
+buttons	18	その他（男）	
+buttons	19	その他（女）	
+buttons	20	ページ単位	
+buttons	21	瞬間	
+buttons	22	高速	
+buttons	23	普通	
+buttons	24	なめらか	
+buttons	25	既読をスキップ	
+buttons	26	未読もスキップ	
+music	0	Invitation to insanity	
+music	1	退屈	
+music	2	狭間	
+music	3	Smoking Walk	
+music	4	翳り	
+music	5	トモダチ	
+music	6	sunny-side up	
+music	7	世界が変わるとき	
+music	8	不穏	
+music	9	邂逅	
+music	10	霧の向こう	
+music	11	全てが消え果てても	
+music	12	BLUE HEAVEN	
+music	13	雫－しずく－	
+music	14	MOON PHASE	
+music	15	Step under the moonlight	
+music	16	月蝕	
+music	17	対峙	
+music	18	HEAT WAVE	
+music	19	狂気	
+music	20	music box	
+music	21	雫-replised-	
+music	22	Go Go! Ladybug	
+music	23	CRAZY PHANTOM	
+voicecast	0	月島　瑠璃子	
+voicecast	1	新庄　沙織	
+voicecast	2	藍原　瑞穂	
+voicecast	3	太田　香奈子	
+voicecast	4	月島　拓也	
+voicecast	5	長瀬　源一郎	
+voicecast	6	吉田　由紀	
+voicecast	7	桂木　美和子	
+actor	0	一宮　桜	
+actor	1	鷹月　さくら	
+actor	2	立花　舞	
+actor	3	今井　かおる	
+actor	4	田中　大輔	
+actor	5	旭　剛	
+actor	6	秋月　まい	
+actor	7	真琴　のあ	
+cardrole	0	RURIKO  TSUKISHIMA as	
+cardrole	1	SAORI SINJYOU as	
+cardrole	2	MIZUHO AIHARA as	
+cardrole	3	KANAKO OHTA	
+cardrole	4	TAKUYA TSUKISHIMA as	
+cardrole	5	GENICHIROU NAGASE as	
+cardrole	6	YUKI YOSHIDA	
+cardrole	7	MIWAKO KATSURAGI as	
