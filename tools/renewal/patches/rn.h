@@ -26,6 +26,10 @@ typedef int (WINAPI *msgbox_t)(HWND, const char *, const char *, u32);
 #define GetMenu             IAT(0x4D82A8, getmenu_t)
 #define CheckMenuItem       IAT(0x4D8330, checkmenu_t)
 #define MessageBoxA         IAT(0x4D82C4, msgbox_t)
+typedef u32 (WINAPI *tgt_t)(void);
+typedef u32 (WINAPI *tbp_t)(u32);
+#define timeGetTime         IAT(0x4D8390, tgt_t)
+#define timeBeginPeriod     IAT(0x4D8398, tbp_t)
 
 /* game */
 #define GAME_WNDPROC        0x4B2FB0        /* the window procedure FUN_004b2fb0 */

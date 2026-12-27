@@ -93,6 +93,7 @@ static void japanese(void)
 /* PE entry (rn.S), before the game starts */
 void rn_init(void)
 {
+    timeBeginPeriod(1);                 /* 1 ms Sleep/timeGetTime for rn_frame_due */
     gpi_t get = k32("GetPrivateProfileIntA");
     u32 (WINAPI *modname_w)(void *, unsigned short *, u32) = k32("GetModuleFileNameW");
     if (modname_w)
@@ -337,3 +338,25 @@ void rn_bars(int pri, void *frame, int bpp)
     fill(frame, 0, SCREEN_H - h, SCREEN_W, h, 0, 0, 0, 0, 0);
 }
 
+
+/* Frame rate. FUN_004a4580 runs one frame of the game when it is due: either by the clock
+ * (frames per second from DAT_004e4ff8; otherwise Sleep(1) and return), or, once start-up has
+ * set DAT_00ccebf0 (0x49407B, before the title), on every call with only a Sleep(0) after it -
+ * the pace then came from the display waiting for the vertical blank. Windowed on today's
+ * systems (or at 120-144 Hz) nothing waits, the game runs at hundreds of frames a second and
+ * everything animated per frame (the opening, the title clouds, the page icon) races. The
+ * every-call branch now goes through rn_frame_due first: at most 60 frames a second, on the
+ * game's own "not yet" path otherwise. */
+#define FRAME_UNITS     50              /* 1/60 s in thirds of a millisecond */
+static u32 next_frame;                  /* in thirds of a millisecond */
+
+int rn_frame_due(void)
+{
+    u32 now = timeGetTime() * 3;
+    if (!next_frame || (int)(now - next_frame) > 3 * 100)   /* first frame, or fell behind */
+        next_frame = now;
+    if ((int)(now - next_frame) < 0)
+        return 0;
+    next_frame += FRAME_UNITS;
+    return 1;
+}
