@@ -41,7 +41,7 @@
         .section .at_4118d8, "ax"
         call    RN_PASS_HOOK
 
-/* frame rate (rn_frame_due). was: jne 4A4885h */
-        .section .at_4a45a2, "ax"
-        jmp     RN_FRAME_GATE
+/* frame clock from the game's start (rn_time). was: jmp [timeGetTime] */
+        .section .at_4a4570, "ax"
+        jmp     RN_TIME
         nop

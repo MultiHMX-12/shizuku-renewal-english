@@ -21,18 +21,3 @@ rn_pass_hook:
         mov     eax, 0x6D7EC4
         ret
 
-/* 0x4A45A2, the every-call branch of the frame tick (was: jne 4A4885h, taken when
- * DAT_00ccebf0 is set): a frame only when rn_frame_due says so, else the clock branch's
- * "not yet" exit (Sleep(1), return) */
-        .globl  rn_frame_gate
-rn_frame_gate:
-        jz      1f                      /* flags of the game's cmp eax,edi: not set */
-        call    rn_frame_due
-        test    eax, eax
-        jz      2f
-        mov     eax, 0x4A4885
-        jmp     eax
-1:      mov     eax, 0x4A45A8
-        jmp     eax
-2:      mov     eax, 0x4A4877
-        jmp     eax

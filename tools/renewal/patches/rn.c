@@ -93,7 +93,7 @@ static void japanese(void)
 /* PE entry (rn.S), before the game starts */
 void rn_init(void)
 {
-    timeBeginPeriod(1);                 /* 1 ms Sleep/timeGetTime for rn_frame_due */
+    timeBeginPeriod(1);                 /* 1 ms Sleep and timeGetTime (rn_time) */
     gpi_t get = k32("GetPrivateProfileIntA");
     u32 (WINAPI *modname_w)(void *, unsigned short *, u32) = k32("GetModuleFileNameW");
     if (modname_w)
@@ -323,10 +323,18 @@ int rn_wait_click(void)
 #define SCREEN_H    (*(volatile int *)0x4E1868)
 typedef void (*fill_t)(void *, int, int, int, int, int, int, int, int, int);
 
+#ifdef RN_DEBUG
+void rn_dbg_draw(void);
+#endif
+
 void rn_bars(int pri, void *frame, int bpp)
 {
     fill_t fill;
     int h;
+#ifdef RN_DEBUG
+    if (pri == 0)
+        rn_dbg_draw();
+#endif
     if (pri != BAR_PRI || !cg98 || GAME_MODE != 3 || SAVELOAD_OPEN)
         return;
     fill = bpp == 16 ? (fill_t)0x464900 : bpp == 24 ? (fill_t)0x46A580 :
@@ -339,24 +347,75 @@ void rn_bars(int pri, void *frame, int bpp)
 }
 
 
-/* Frame rate. FUN_004a4580 runs one frame of the game when it is due: either by the clock
- * (frames per second from DAT_004e4ff8; otherwise Sleep(1) and return), or, once start-up has
- * set DAT_00ccebf0 (0x49407B, before the title), on every call with only a Sleep(0) after it -
- * the pace then came from the display waiting for the vertical blank. Windowed on today's
- * systems (or at 120-144 Hz) nothing waits, the game runs at hundreds of frames a second and
- * everything animated per frame (the opening, the title clouds, the page icon) races. The
- * every-call branch now goes through rn_frame_due first: at most 60 frames a second, on the
- * game's own "not yet" path otherwise. */
-#define FRAME_UNITS     50              /* 1/60 s in thirds of a millisecond */
-static u32 next_frame;                  /* in thirds of a millisecond */
+/* Frame clock. FUN_004a4580 runs a frame when it is due by the clock: the time (FUN_004a4570,
+ * timeGetTime) goes into a float (DAT_00ccebd8) and each frame adds 1000/fps ms to the next
+ * due time (DAT_00ccec00). timeGetTime counts from Windows start-up, and a float has 24 bits:
+ * after 2^30 ms (12.4 days; with Fast Startup, shutting down does not reset it) the float only
+ * moves in steps of 128 ms, "+33 ms" rounds back to the same value, the due time never moves
+ * and every pass of the main loop runs a frame (500 a second: the opening, the title clouds
+ * and the page icon race). rn_time, in place of FUN_004a4570's jump to timeGetTime, counts
+ * from the game's start instead (exact for 4.6 hours, 2 ms steps at 9, 16 at 74).
+ * timeBeginPeriod(1) in rn_init: 1 ms Sleep for the loop's waits and the movies' clock. */
+static u32 time_base;
 
-int rn_frame_due(void)
+#ifdef RN_DEBUG
+static void dbg_report(void);
+static u32 dbg_clock;
+#endif
+
+u32 WINAPI rn_time(void)
 {
-    u32 now = timeGetTime() * 3;
-    if (!next_frame || (int)(now - next_frame) > 3 * 100)   /* first frame, or fell behind */
-        next_frame = now;
-    if ((int)(now - next_frame) < 0)
-        return 0;
-    next_frame += FRAME_UNITS;
-    return 1;
+    u32 t = timeGetTime();
+#ifdef RN_DEBUG
+    dbg_clock++;
+    dbg_report();
+#endif
+    if (!time_base)
+        time_base = t - 1000;           /* the tick reads 0 as "not set yet" */
+    return t - time_base;
 }
+
+#ifdef RN_DEBUG
+/* Debug build only (RN_DEBUG=1 rnexe.py): once a second the window title shows what the frame
+ * tick did in that second - clock: readings of the frame clock (one per FUN_004a4580 call);
+ * draw: frames composed (FUN_00411660); tmr: the smallest timeGetTime step seen; up: Windows
+ * uptime in days; flag: DAT_00ccebf0; fps: DAT_004e4ff8; mode: GAME_MODE. */
+#define MAIN_HWND       (*(HWND *)0xD1760C)
+#define TICK_FLAG       (*(volatile int *)0xCCEBF0)
+#define TICK_FPS        (*(volatile int *)0x4E4FF8)
+static u32 dbg_draw, dbg_last, dbg_t, dbg_step = 999;
+
+static void dbg_report(void)
+{
+    typedef int (WINAPI *swt_t)(HWND, const char *);
+    static swt_t swt;
+    char t[200];
+    u32 now = timeGetTime();
+    if (now != dbg_t) {
+        if (dbg_t && now - dbg_t < dbg_step)
+            dbg_step = now - dbg_t;
+        dbg_t = now;
+    }
+    if (!dbg_last)
+        dbg_last = now;
+    if (now - dbg_last < 1000)
+        return;
+    if (!swt)
+        swt = (swt_t)GetProcAddress(GetModuleHandleA("user32.dll"), "SetWindowTextA");
+    wsprintfA(t, "CLOCKFIX dbg | clock %u/s | draw %u/s | tmr %ums | up %u.%u d | flag %d fps %d mode %d",
+              dbg_clock, dbg_draw, dbg_step, now / 86400000, now / 8640000 % 10,
+              TICK_FLAG, TICK_FPS, GAME_MODE);
+    if (swt && MAIN_HWND)
+        swt(MAIN_HWND, t);
+    dbg_clock = dbg_draw = 0;
+    dbg_step = 999;
+    dbg_last = now;
+}
+
+void rn_dbg_draw(void)
+{
+    dbg_draw++;
+    dbg_report();
+}
+#endif
+

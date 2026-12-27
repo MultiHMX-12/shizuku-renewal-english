@@ -39,7 +39,7 @@ ORIGINAL = {
     0x49017B: bytes.fromhex('e870e5feff'),
     0x490542: bytes.fromhex('e8a9e1feff'),
     0x4118D8: bytes.fromhex('b8c47e6d00'),
-    0x4A45A2: bytes.fromhex('0f85dd020000'),
+    0x4A4570: bytes.fromhex('ff2590834d00'),
 }
 # vwf_sites.S: English only
 ORIGINAL_EN = {
@@ -93,7 +93,9 @@ def patch(src=SRC_EXE, dst=OUT):
     entry = struct.unpack_from('<I', d, pe + 40)[0]
     code, syms = cpatch.build(['vwf.c', 'vwf.S', 'rn.c', 'rn.S'], BASE + crva,
                               defines={'ORIG_ENTRY': hex(BASE + entry),
-                                       'LANG_TABLE': hex(BASE + crva + CODE_SIZE)}, srcdir=PATCHES)
+                                       'LANG_TABLE': hex(BASE + crva + CODE_SIZE),
+                                       **({'RN_DEBUG': '1'} if os.environ.get('RN_DEBUG') else {})},
+                              srcdir=PATCHES)
     if len(code) > CODE_SIZE:
         sys.exit(f'patch code {len(code):#x} bytes > {CODE_SIZE:#x}')
     co = szexe.va_to_off(d, BASE + crva)
@@ -104,7 +106,7 @@ def patch(src=SRC_EXE, dst=OUT):
                'RN_BGM_NAME': hex(syms['rn_bgm_name']),
                'RN_TYPING_CLICK': hex(syms['rn_typing_click']), 'RN_WAIT_CLICK': hex(syms['rn_wait_click']),
                'RN_PASS_HOOK': hex(syms['rn_pass_hook']),
-               'RN_FRAME_GATE': hex(syms['rn_frame_gate'])}
+               'RN_TIME': hex(syms['rn_time'])}
     off = lambda a: szexe.va_to_off(d, a)
     nsites = cpatch.apply_sites(d, 'rn_sites.S', ORIGINAL, off, src, defines=defines, srcdir=PATCHES)
     struct.pack_into('<I', d, pe + 40, syms['rn_entry'] - BASE)
